@@ -1,18 +1,4 @@
-# 🐕 Il Segugio
-
-**Controlla chi ti spia sul telefono. Nessun server, nessun dato raccolto, codice open source.**
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Kotlin](https://img.shields.io/badge/Kotlin-1.9.24-blue.svg)](https://kotlinlang.org)
-
-> 🔒 **Zero connessioni a internet.** Tutto resta sul tuo telefono, cifrato.  
-> 👁️ **Open source MIT:** leggi il codice tu stesso. Non devi fidarti di noi.  
-> 🚀 **In arrivo su Google Play.** [Lascia la tua email per la beta →](METTI-LINK-GOOGLE-FORM)
-
-![Dashboard](screenshot_01.png)
-![Livello di protezione](screenshot_02.png)
-![Scansione](screenshot_03.png)
-![Diario](screenshot_04.png)# Il Segugio
+# Il Segugio
 
 App Android gratuita e **open source** per chi ha paura di essere spiato o controllato sul proprio telefono ("civili paranoici", nel senso buono).
 
@@ -36,7 +22,7 @@ Lo pubblichiamo per dimostrare quello che diciamo: **Il Segugio non ha un server
 
 ## Licenza
 
-[LICENSE](LICENSE). Puoi leggerlo, copiarlo, modificarlo, purché tu lasci la nota di copyright originale.
+Distribuito con licenza MIT — vedi il file [LICENSE](LICENSE). Puoi leggerlo, copiarlo, modificarlo, purché tu lasci la nota di copyright originale.
 
 ## Chi lo fa
 
