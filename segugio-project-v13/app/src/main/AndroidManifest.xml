@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Necessario da Android 11+ per poter verificare se queste app specifiche
+         sono installate (Controllo comunicazioni sicure, vedi brief sezione 9ter) -->
+    <queries>
+        <package android:name="org.thoughtcrime.securesms" />
+        <package android:name="ch.threema.app" />
+        <package android:name="ch.protonmail.android" />
+        <package android:name="de.tutao.tutanota" />
+        <package android:name="com.flowcrypt.email" />
+        <package android:name="com.google.android.gm" />
+    </queries>
+
+    <!-- Promemoria spegni-e-riaccendi (Android 13+) -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!-- Segugio Plus: acquisto in-app tramite Google Play Billing -->
+    <uses-permission android:name="com.android.vending.BILLING" />
+
+    <!-- Controllo dopo lunga inattività -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <!-- Controllo stato VPN -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+
+    <!-- Controllo Bluetooth e NFC -->
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <uses-permission android:name="android.permission.NFC" />
+
+    <application
+        android:allowBackup="false"
+        android:fullBackupContent="false"
+        android:label="Segugio Spike"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:localeConfig="@xml/locales_config"
+        android:theme="@style/Theme.SegugioSpike">
+
+        <activity
+            android:name=".onboarding.OnboardingActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".dashboard.DashboardActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".billing.SegugioPlusActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".scan.ScanActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".diary.DiaryActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".inactivity.OwnerVerificationActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".gmailguide.GmailGuideActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".smishing.SmishingGuideActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".privatespace.PrivateSpaceGuideActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".privatespace.TrackerGuideActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".privatespace.BackupGuideActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".privatespace.AutoBlockerGuideActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".protection.ProtectionScoreActivity"
+            android:exported="false" />
+
+        <receiver
+            android:name=".inactivity.BootReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+
+        <receiver
+            android:name=".reminder.ReminderReceiver"
+            android:exported="false" />
+
+        <receiver
+            android:name=".reminder.ScanReminderReceiver"
+            android:exported="false" />
+
+        <receiver
+            android:name=".usb.PowerConnectionReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Verifica 4: Device Admin -->
+        <receiver
+            android:name=".SegugioDeviceAdminReceiver"
+            android:label="Segugio - Amministrazione dispositivo"
+            android:permission="android.permission.BIND_DEVICE_ADMIN"
+            android:exported="true">
+            <meta-data
+                android:name="android.app.device_admin"
+                android:resource="@xml/device_admin_policies" />
+            <intent-filter>
+                <action android:name="android.app.action.DEVICE_ADMIN_ENABLED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Necessario per condividere il PDF esportato del diario (Segugio Plus)
+             fuori dall'app, senza esporre direttamente i file interni. -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <receiver
+            android:name=".reminder.AutoScanReceiver"
+            android:exported="false" />
+
+        <receiver
+            android:name=".widget.SegugioWidgetProvider"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/segugio_widget_info" />
+        </receiver>
+
+        <!-- Verifica 1: Accessibility Service (rileva SE ALTRE app lo usano, non serve dichiarare qui
+             un servizio nostro per questa verifica - vedi MainActivity per la lettura) -->
+
+    </application>
+
+</manifest>

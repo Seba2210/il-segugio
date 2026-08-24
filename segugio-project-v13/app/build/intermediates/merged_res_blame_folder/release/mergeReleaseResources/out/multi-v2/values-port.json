@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.segugio.spike.app-mergeReleaseResources-41:/values-port/values-port.xml",
+            "map": [
+                {
+                    "source": "/Users/sr/.gradle/caches/8.13/transforms/e8058ce03971896a493f87576204a90f/transformed/appcompat-1.7.0/res/values-port/values-port.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "55",
+                        "endOffsets": "106"
+                    }
+                }
+            ]
+        }
+    ]
+}

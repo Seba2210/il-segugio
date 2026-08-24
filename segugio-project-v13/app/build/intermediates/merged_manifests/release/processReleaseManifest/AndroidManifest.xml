@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.segugio.spike"
+    android:versionCode="13"
+    android:versionName="1.0" >
+
+    <uses-sdk
+        android:minSdkVersion="29"
+        android:targetSdkVersion="36" />
+
+    <!--
+         Necessario da Android 11+ per poter verificare se queste app specifiche
+         sono installate (Controllo comunicazioni sicure, vedi brief sezione 9ter)
+    -->
+    <queries>
+        <package android:name="org.thoughtcrime.securesms" />
+        <package android:name="ch.threema.app" />
+        <package android:name="ch.protonmail.android" />
+        <package android:name="de.tutao.tutanota" />
+        <package android:name="com.flowcrypt.email" />
+        <package android:name="com.google.android.gm" />
+
+        <intent>
+            <action android:name="com.android.vending.billing.InAppBillingService.BIND" />
+        </intent>
+        <intent>
+            <action android:name="com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND" />
+        </intent>
+    </queries>
+
+    <!-- Promemoria spegni-e-riaccendi (Android 13+) -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!-- Segugio Plus: acquisto in-app tramite Google Play Billing -->
+    <uses-permission android:name="com.android.vending.BILLING" />
+
+    <!-- Controllo dopo lunga inattività -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <!-- Controllo stato VPN -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+
+    <!-- Controllo Bluetooth e NFC -->
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <uses-permission android:name="android.permission.NFC" />
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" /> <!-- suppress DeprecatedClassUsageInspection -->
+    <uses-permission android:name="android.permission.USE_FINGERPRINT" />
+
+    <permission
+        android:name="com.segugio.spike.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        android:protectionLevel="signature" />
+
+    <uses-permission android:name="com.segugio.spike.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="false"
+        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+        android:extractNativeLibs="false"
+        android:fullBackupContent="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Segugio Spike"
+        android:localeConfig="@xml/locales_config"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:theme="@style/Theme.SegugioSpike" >
+        <activity
+            android:name="com.segugio.spike.onboarding.OnboardingActivity"
+            android:exported="true" >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.segugio.spike.dashboard.DashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.segugio.spike.billing.SegugioPlusActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.segugio.spike.scan.ScanActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.segugio.spike.diary.DiaryActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.segugio.spike.inactivity.OwnerVerificationActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.segugio.spike.gmailguide.GmailGuideActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.segugio.spike.smishing.SmishingGuideActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.segugio.spike.privatespace.PrivateSpaceGuideActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.segugio.spike.privatespace.TrackerGuideActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.segugio.spike.privatespace.BackupGuideActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.segugio.spike.privatespace.AutoBlockerGuideActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.segugio.spike.protection.ProtectionScoreActivity"
+            android:exported="false" />
+
+        <receiver
+            android:name="com.segugio.spike.inactivity.BootReceiver"
+            android:exported="true" >
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="com.segugio.spike.reminder.ReminderReceiver"
+            android:exported="false" />
+        <receiver
+            android:name="com.segugio.spike.reminder.ScanReminderReceiver"
+            android:exported="false" />
+        <receiver
+            android:name="com.segugio.spike.usb.PowerConnectionReceiver"
+            android:exported="true" >
+            <intent-filter>
+                <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Verifica 4: Device Admin -->
+        <receiver
+            android:name="com.segugio.spike.SegugioDeviceAdminReceiver"
+            android:exported="true"
+            android:label="Segugio - Amministrazione dispositivo"
+            android:permission="android.permission.BIND_DEVICE_ADMIN" >
+            <meta-data
+                android:name="android.app.device_admin"
+                android:resource="@xml/device_admin_policies" />
+
+            <intent-filter>
+                <action android:name="android.app.action.DEVICE_ADMIN_ENABLED" />
+            </intent-filter>
+        </receiver>
+
+        <!--
+             Necessario per condividere il PDF esportato del diario (Segugio Plus)
+             fuori dall'app, senza esporre direttamente i file interni.
+        -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="com.segugio.spike.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true" >
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <receiver
+            android:name="com.segugio.spike.reminder.AutoScanReceiver"
+            android:exported="false" />
+        <receiver
+            android:name="com.segugio.spike.widget.SegugioWidgetProvider"
+            android:exported="false" >
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/segugio_widget_info" />
+        </receiver>
+
+        <!--
+             Verifica 1: Accessibility Service (rileva SE ALTRE app lo usano, non serve dichiarare qui
+             un servizio nostro per questa verifica - vedi MainActivity per la lettura)
+        -->
+
+        <meta-data
+            android:name="com.google.android.play.billingclient.version"
+            android:value="8.0.0" />
+
+        <activity
+            android:name="com.android.billingclient.api.ProxyBillingActivity"
+            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+            android:exported="false"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+        <activity
+            android:name="com.android.billingclient.api.ProxyBillingActivityV2"
+            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+            android:exported="false"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+        <activity
+            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+            android:exported="false"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+
+        <meta-data
+            android:name="com.google.android.gms.version"
+            android:value="@integer/google_play_services_version" />
+
+        <provider
+            android:name="androidx.startup.InitializationProvider"
+            android:authorities="com.segugio.spike.androidx-startup"
+            android:exported="false" >
+            <meta-data
+                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+                android:value="androidx.startup" />
+            <meta-data
+                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+                android:value="androidx.startup" />
+            <meta-data
+                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+                android:value="androidx.startup" />
+        </provider>
+
+        <receiver
+            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+            android:directBootAware="false"
+            android:enabled="true"
+            android:exported="true"
+            android:permission="android.permission.DUMP" >
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+            </intent-filter>
+        </receiver>
+
+        <service
+            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+            android:exported="false" >
+            <meta-data
+                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+                android:value="cct" />
+        </service>
+        <service
+            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+            android:exported="false"
+            android:permission="android.permission.BIND_JOB_SERVICE" >
+        </service>
+
+        <receiver
+            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+            android:exported="false" />
+    </application>
+
+</manifest>

@@ -1,0 +1,146 @@
+[
+    {
+        "merged": "com.segugio.spike.app-debug-43:/drawable-nodpi_ic_segugio_mascot_scanning.png.flat",
+        "source": "com.segugio.spike.app-main-45:/drawable-nodpi/ic_segugio_mascot_scanning.png"
+    },
+    {
+        "merged": "com.segugio.spike.app-debug-43:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.segugio.spike.app-main-45:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-debug-43:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.segugio.spike.app-main-45:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-debug-43:/drawable-nodpi_ic_segugio_mascot.png.flat",
+        "source": "com.segugio.spike.app-main-45:/drawable-nodpi/ic_segugio_mascot.png"
+    },
+    {
+        "merged": "com.segugio.spike.app-debug-43:/layout_widget_segugio.xml.flat",
+        "source": "com.segugio.spike.app-main-45:/layout/widget_segugio.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-debug-43:/drawable-nodpi_ic_launcher_dog.png.flat",
+        "source": "com.segugio.spike.app-main-45:/drawable-nodpi/ic_launcher_dog.png"
+    },
+    {
+        "merged": "com.segugio.spike.app-debug-43:/layout_activity_owner_verification.xml.flat",
+        "source": "com.segugio.spike.app-main-45:/layout/activity_owner_verification.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-debug-43:/drawable-nodpi_ic_segugio_shield.png.flat",
+        "source": "com.segugio.spike.app-main-45:/drawable-nodpi/ic_segugio_shield.png"
+    },
+    {
+        "merged": "com.segugio.spike.app-debug-43:/layout_activity_autoblocker_guide.xml.flat",
+        "source": "com.segugio.spike.app-main-45:/layout/activity_autoblocker_guide.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-debug-43:/layout_activity_tracker_guide.xml.flat",
+        "source": "com.segugio.spike.app-main-45:/layout/activity_tracker_guide.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-debug-43:/layout_activity_segugio_plus.xml.flat",
+        "source": "com.segugio.spike.app-main-45:/layout/activity_segugio_plus.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-debug-43:/xml_device_admin_policies.xml.flat",
+        "source": "com.segugio.spike.app-main-45:/xml/device_admin_policies.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-debug-43:/layout_activity_onboarding.xml.flat",
+        "source": "com.segugio.spike.app-main-45:/layout/activity_onboarding.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-debug-43:/drawable-nodpi_ic_segugio_mascot_alert.png.flat",
+        "source": "com.segugio.spike.app-main-45:/drawable-nodpi/ic_segugio_mascot_alert.png"
+    },
+    {
+        "merged": "com.segugio.spike.app-debug-43:/drawable-nodpi_ic_launcher_shield.png.flat",
+        "source": "com.segugio.spike.app-main-45:/drawable-nodpi/ic_launcher_shield.png"
+    },
+    {
+        "merged": "com.segugio.spike.app-debug-43:/drawable-nodpi_ic_launcher_monochrome.png.flat",
+        "source": "com.segugio.spike.app-main-45:/drawable-nodpi/ic_launcher_monochrome.png"
+    },
+    {
+        "merged": "com.segugio.spike.app-debug-43:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.segugio.spike.app-main-45:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-debug-43:/layout_activity_scan.xml.flat",
+        "source": "com.segugio.spike.app-main-45:/layout/activity_scan.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-debug-43:/drawable_section_header_bg.xml.flat",
+        "source": "com.segugio.spike.app-main-45:/drawable/section_header_bg.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-debug-43:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.segugio.spike.app-main-45:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-debug-43:/layout_item_scan_app.xml.flat",
+        "source": "com.segugio.spike.app-main-45:/layout/item_scan_app.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-debug-43:/xml_file_paths.xml.flat",
+        "source": "com.segugio.spike.app-main-45:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-debug-43:/layout_activity_smishing_guide.xml.flat",
+        "source": "com.segugio.spike.app-main-45:/layout/activity_smishing_guide.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-debug-43:/layout_widget_segugio_expanded.xml.flat",
+        "source": "com.segugio.spike.app-main-45:/layout/widget_segugio_expanded.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-debug-43:/layout_activity_diary.xml.flat",
+        "source": "com.segugio.spike.app-main-45:/layout/activity_diary.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-debug-43:/layout_item_protection_row.xml.flat",
+        "source": "com.segugio.spike.app-main-45:/layout/item_protection_row.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-debug-43:/layout_activity_protection_score.xml.flat",
+        "source": "com.segugio.spike.app-main-45:/layout/activity_protection_score.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-debug-43:/layout_activity_dashboard.xml.flat",
+        "source": "com.segugio.spike.app-main-45:/layout/activity_dashboard.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-debug-43:/xml_segugio_widget_info.xml.flat",
+        "source": "com.segugio.spike.app-main-45:/xml/segugio_widget_info.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-debug-43:/layout_activity_gmail_guide.xml.flat",
+        "source": "com.segugio.spike.app-main-45:/layout/activity_gmail_guide.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-debug-43:/layout_item_diary_entry.xml.flat",
+        "source": "com.segugio.spike.app-main-45:/layout/item_diary_entry.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-debug-43:/layout_activity_private_space_guide.xml.flat",
+        "source": "com.segugio.spike.app-main-45:/layout/activity_private_space_guide.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-debug-43:/drawable_widget_bg.xml.flat",
+        "source": "com.segugio.spike.app-main-45:/drawable/widget_bg.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-debug-43:/layout_fragment_onboarding_step.xml.flat",
+        "source": "com.segugio.spike.app-main-45:/layout/fragment_onboarding_step.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-debug-43:/xml_locales_config.xml.flat",
+        "source": "com.segugio.spike.app-main-45:/xml/locales_config.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-debug-43:/layout_activity_backup_guide.xml.flat",
+        "source": "com.segugio.spike.app-main-45:/layout/activity_backup_guide.xml"
+    }
+]

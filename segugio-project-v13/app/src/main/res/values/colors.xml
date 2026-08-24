@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_deep">#161C2A</color>
+    <color name="bg_panel">#212A3E</color>
+    <color name="text_primary">#F3F1EA</color>
+    <color name="text_muted">#9AA3B8</color>
+    <color name="gold">#D9A441</color>
+    <color name="sage">#7FA37A</color>
+    <color name="ember">#C97B3D</color>
+    <color name="alert_red">#C25450</color>
+</resources>

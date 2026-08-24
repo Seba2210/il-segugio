@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Il Segugio, solo musetto: niente corpo/zampe/coda, che avevano
+     creato più problemi che altro. Design più semplice = meno punti
+     dove qualcosa può andare storto. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <group
+        android:pivotX="32"
+        android:pivotY="33"
+        android:scaleX="0.78"
+        android:scaleY="0.78"
+        android:translateX="22"
+        android:translateY="20">
+
+        <!-- Orecchio sinistro -->
+        <path
+            android:fillColor="#8B5A2B"
+            android:pathData="M21,17c-7,2 -11,11 -10,22c0.5,6.5 3,11 7,12.5c-2.5,-5 -3.5,-13 -2.5,-20c1,-6.5 3.5,-11 5.5,-14.5Z" />
+
+        <!-- Orecchio destro -->
+        <path
+            android:fillColor="#8B5A2B"
+            android:pathData="M43,17c7,2 11,11 10,22c-0.5,6.5 -3,11 -7,12.5c2.5,-5 3.5,-13 2.5,-20c-1,-6.5 -3.5,-11 -5.5,-14.5Z" />
+
+        <!-- Testa e muso, una sagoma unica -->
+        <path
+            android:fillColor="#C68642"
+            android:pathData="M32,11c-8.5,0 -14.5,6.2 -14.5,14c0,5.2 2,9.3 4.3,12.3c-1.8,4 -2.3,9 -0.3,12.8c1.8,3.4 5.8,5 10.5,5s8.7,-1.6 10.5,-5c2,-3.8 1.5,-8.8 -0.3,-12.8c2.3,-3 4.3,-7.1 4.3,-12.3c0,-7.8 -6,-14 -14.5,-14Z" />
+
+        <!-- Occhi -->
+        <path
+            android:fillColor="#2E1D12"
+            android:pathData="M26.3,24.2A1.7,1.7 0 1,0 29.7,24.2A1.7,1.7 0 1,0 26.3,24.2Z" />
+        <path
+            android:fillColor="#2E1D12"
+            android:pathData="M34.3,24.2A1.7,1.7 0 1,0 37.7,24.2A1.7,1.7 0 1,0 34.3,24.2Z" />
+
+        <!-- Naso -->
+        <path
+            android:fillColor="#2E1D12"
+            android:pathData="M28.4,46.5A3.6,2.6 0 1,0 35.6,46.5A3.6,2.6 0 1,0 28.4,46.5Z" />
+
+        <!-- Sorriso -->
+        <path
+            android:strokeColor="#5C3A1E"
+            android:strokeWidth="1.1"
+            android:strokeLineCap="round"
+            android:strokeAlpha="0.8"
+            android:pathData="M32,49.5v1.5M28,53c2,1.8 6,1.8 8,0" />
+
+        <!-- Collare -->
+        <path
+            android:strokeColor="#D9A441"
+            android:strokeWidth="2.6"
+            android:strokeLineCap="round"
+            android:pathData="M21,55c3,2.5 17,2.5 22,0" />
+
+    </group>
+</vector>

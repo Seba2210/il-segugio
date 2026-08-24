@@ -1,0 +1,468 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.segugio.spike"
+4    android:versionCode="13"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="29"
+9        android:targetSdkVersion="36" />
+10
+11    <!--
+12         Necessario da Android 11+ per poter verificare se queste app specifiche
+13         sono installate (Controllo comunicazioni sicure, vedi brief sezione 9ter)
+14    -->
+15    <queries>
+15-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:7:5-14:15
+16        <package android:name="org.thoughtcrime.securesms" />
+16-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:8:9-62
+16-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:8:18-59
+17        <package android:name="ch.threema.app" />
+17-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:9:9-50
+17-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:9:18-47
+18        <package android:name="ch.protonmail.android" />
+18-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:10:9-57
+18-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:10:18-54
+19        <package android:name="de.tutao.tutanota" />
+19-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:11:9-53
+19-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:11:18-50
+20        <package android:name="com.flowcrypt.email" />
+20-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:12:9-55
+20-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:12:18-52
+21        <package android:name="com.google.android.gm" />
+21-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:13:9-57
+21-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:13:18-54
+22
+23        <intent>
+23-->[com.android.billingclient:billing:8.0.0] /Users/sr/.gradle/caches/8.13/transforms/cedef56d06363fafbea3c584aec2a907/transformed/billing-8.0.0/AndroidManifest.xml:13:9-15:18
+24            <action android:name="com.android.vending.billing.InAppBillingService.BIND" />
+24-->[com.android.billingclient:billing:8.0.0] /Users/sr/.gradle/caches/8.13/transforms/cedef56d06363fafbea3c584aec2a907/transformed/billing-8.0.0/AndroidManifest.xml:14:13-91
+24-->[com.android.billingclient:billing:8.0.0] /Users/sr/.gradle/caches/8.13/transforms/cedef56d06363fafbea3c584aec2a907/transformed/billing-8.0.0/AndroidManifest.xml:14:21-88
+25        </intent>
+26        <intent>
+26-->[com.android.billingclient:billing:8.0.0] /Users/sr/.gradle/caches/8.13/transforms/cedef56d06363fafbea3c584aec2a907/transformed/billing-8.0.0/AndroidManifest.xml:16:9-18:18
+27            <action android:name="com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND" />
+27-->[com.android.billingclient:billing:8.0.0] /Users/sr/.gradle/caches/8.13/transforms/cedef56d06363fafbea3c584aec2a907/transformed/billing-8.0.0/AndroidManifest.xml:17:13-116
+27-->[com.android.billingclient:billing:8.0.0] /Users/sr/.gradle/caches/8.13/transforms/cedef56d06363fafbea3c584aec2a907/transformed/billing-8.0.0/AndroidManifest.xml:17:21-113
+28        </intent>
+29    </queries>
+30
+31    <!-- Promemoria spegni-e-riaccendi (Android 13+) -->
+32    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+32-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:17:5-77
+32-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:17:22-74
+33
+34    <!-- Segugio Plus: acquisto in-app tramite Google Play Billing -->
+35    <uses-permission android:name="com.android.vending.BILLING" />
+35-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:20:5-67
+35-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:20:22-64
+36
+37    <!-- Controllo dopo lunga inattività -->
+38    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+38-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:23:5-81
+38-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:23:22-78
+39
+40    <!-- Controllo stato VPN -->
+41    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+41-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:26:5-79
+41-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:26:22-76
+42    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+42-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:27:5-76
+42-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:27:22-73
+43
+44    <!-- Controllo Bluetooth e NFC -->
+45    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+45-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:30:5-76
+45-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:30:22-73
+46    <uses-permission android:name="android.permission.NFC" />
+46-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:31:5-62
+46-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:31:22-59
+47    <uses-permission android:name="android.permission.USE_BIOMETRIC" /> <!-- suppress DeprecatedClassUsageInspection -->
+47-->[androidx.biometric:biometric:1.1.0] /Users/sr/.gradle/caches/8.13/transforms/631a7defdd1b3abd3ebb09c73e7488de/transformed/biometric-1.1.0/AndroidManifest.xml:24:5-72
+47-->[androidx.biometric:biometric:1.1.0] /Users/sr/.gradle/caches/8.13/transforms/631a7defdd1b3abd3ebb09c73e7488de/transformed/biometric-1.1.0/AndroidManifest.xml:24:22-69
+48    <uses-permission android:name="android.permission.USE_FINGERPRINT" />
+48-->[androidx.biometric:biometric:1.1.0] /Users/sr/.gradle/caches/8.13/transforms/631a7defdd1b3abd3ebb09c73e7488de/transformed/biometric-1.1.0/AndroidManifest.xml:27:5-74
+48-->[androidx.biometric:biometric:1.1.0] /Users/sr/.gradle/caches/8.13/transforms/631a7defdd1b3abd3ebb09c73e7488de/transformed/biometric-1.1.0/AndroidManifest.xml:27:22-71
+49
+50    <permission
+50-->[androidx.core:core:1.13.1] /Users/sr/.gradle/caches/8.13/transforms/0512dc42979c53a5dc054433350cb093/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+51        android:name="com.segugio.spike.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+51-->[androidx.core:core:1.13.1] /Users/sr/.gradle/caches/8.13/transforms/0512dc42979c53a5dc054433350cb093/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+52        android:protectionLevel="signature" />
+52-->[androidx.core:core:1.13.1] /Users/sr/.gradle/caches/8.13/transforms/0512dc42979c53a5dc054433350cb093/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+53
+54    <uses-permission android:name="com.segugio.spike.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+54-->[androidx.core:core:1.13.1] /Users/sr/.gradle/caches/8.13/transforms/0512dc42979c53a5dc054433350cb093/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+54-->[androidx.core:core:1.13.1] /Users/sr/.gradle/caches/8.13/transforms/0512dc42979c53a5dc054433350cb093/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+55    <uses-permission android:name="android.permission.INTERNET" />
+55-->[com.google.android.datatransport:transport-backend-cct:3.1.8] /Users/sr/.gradle/caches/8.13/transforms/598d8a4e18c41dd3693f9998c341e557/transformed/transport-backend-cct-3.1.8/AndroidManifest.xml:25:5-67
+55-->[com.google.android.datatransport:transport-backend-cct:3.1.8] /Users/sr/.gradle/caches/8.13/transforms/598d8a4e18c41dd3693f9998c341e557/transformed/transport-backend-cct-3.1.8/AndroidManifest.xml:25:22-64
+56
+57    <application
+57-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:33:5-167:19
+58        android:allowBackup="false"
+58-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:34:9-36
+59        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+59-->[androidx.core:core:1.13.1] /Users/sr/.gradle/caches/8.13/transforms/0512dc42979c53a5dc054433350cb093/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+60        android:extractNativeLibs="false"
+61        android:fullBackupContent="false"
+61-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:35:9-42
+62        android:icon="@mipmap/ic_launcher"
+62-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:37:9-43
+63        android:label="Segugio Spike"
+63-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:36:9-38
+64        android:localeConfig="@xml/locales_config"
+64-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:39:9-51
+65        android:roundIcon="@mipmap/ic_launcher_round"
+65-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:38:9-54
+66        android:theme="@style/Theme.SegugioSpike" >
+66-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:40:9-50
+67        <activity
+67-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:42:9-49:20
+68            android:name="com.segugio.spike.onboarding.OnboardingActivity"
+68-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:43:13-58
+69            android:exported="true" >
+69-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:44:13-36
+70            <intent-filter>
+70-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:45:13-48:29
+71                <action android:name="android.intent.action.MAIN" />
+71-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:46:17-69
+71-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:46:25-66
+72
+73                <category android:name="android.intent.category.LAUNCHER" />
+73-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:47:17-77
+73-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:47:27-74
+74            </intent-filter>
+75        </activity>
+76        <activity
+76-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:51:9-53:40
+77            android:name="com.segugio.spike.dashboard.DashboardActivity"
+77-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:52:13-56
+78            android:exported="false" />
+78-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:53:13-37
+79        <activity
+79-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:55:9-57:40
+80            android:name="com.segugio.spike.billing.SegugioPlusActivity"
+80-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:56:13-56
+81            android:exported="false" />
+81-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:57:13-37
+82        <activity
+82-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:59:9-61:40
+83            android:name="com.segugio.spike.scan.ScanActivity"
+83-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:60:13-46
+84            android:exported="false" />
+84-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:61:13-37
+85        <activity
+85-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:63:9-65:40
+86            android:name="com.segugio.spike.diary.DiaryActivity"
+86-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:64:13-48
+87            android:exported="false" />
+87-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:65:13-37
+88        <activity
+88-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:67:9-69:40
+89            android:name="com.segugio.spike.inactivity.OwnerVerificationActivity"
+89-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:68:13-65
+90            android:exported="false" />
+90-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:69:13-37
+91        <activity
+91-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:71:9-73:40
+92            android:name="com.segugio.spike.gmailguide.GmailGuideActivity"
+92-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:72:13-58
+93            android:exported="false" />
+93-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:73:13-37
+94        <activity
+94-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:75:9-77:40
+95            android:name="com.segugio.spike.smishing.SmishingGuideActivity"
+95-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:76:13-59
+96            android:exported="false" />
+96-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:77:13-37
+97        <activity
+97-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:79:9-81:40
+98            android:name="com.segugio.spike.privatespace.PrivateSpaceGuideActivity"
+98-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:80:13-67
+99            android:exported="false" />
+99-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:81:13-37
+100        <activity
+100-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:83:9-85:40
+101            android:name="com.segugio.spike.privatespace.TrackerGuideActivity"
+101-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:84:13-62
+102            android:exported="false" />
+102-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:85:13-37
+103        <activity
+103-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:87:9-89:40
+104            android:name="com.segugio.spike.privatespace.BackupGuideActivity"
+104-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:88:13-61
+105            android:exported="false" />
+105-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:89:13-37
+106        <activity
+106-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:91:9-93:40
+107            android:name="com.segugio.spike.privatespace.AutoBlockerGuideActivity"
+107-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:92:13-66
+108            android:exported="false" />
+108-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:93:13-37
+109        <activity
+109-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:95:9-97:40
+110            android:name="com.segugio.spike.protection.ProtectionScoreActivity"
+110-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:96:13-63
+111            android:exported="false" />
+111-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:97:13-37
+112
+113        <receiver
+113-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:99:9-105:20
+114            android:name="com.segugio.spike.inactivity.BootReceiver"
+114-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:100:13-52
+115            android:exported="true" >
+115-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:101:13-36
+116            <intent-filter>
+116-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:102:13-104:29
+117                <action android:name="android.intent.action.BOOT_COMPLETED" />
+117-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:103:17-79
+117-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:103:25-76
+118            </intent-filter>
+119        </receiver>
+120        <receiver
+120-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:107:9-109:40
+121            android:name="com.segugio.spike.reminder.ReminderReceiver"
+121-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:108:13-54
+122            android:exported="false" />
+122-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:109:13-37
+123        <receiver
+123-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:111:9-113:40
+124            android:name="com.segugio.spike.reminder.ScanReminderReceiver"
+124-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:112:13-58
+125            android:exported="false" />
+125-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:113:13-37
+126        <receiver
+126-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:115:9-121:20
+127            android:name="com.segugio.spike.usb.PowerConnectionReceiver"
+127-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:116:13-56
+128            android:exported="true" >
+128-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:117:13-36
+129            <intent-filter>
+129-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:118:13-120:29
+130                <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+130-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:119:17-87
+130-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:119:25-84
+131            </intent-filter>
+132        </receiver>
+133
+134        <!-- Verifica 4: Device Admin -->
+135        <receiver
+135-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:124:9-135:20
+136            android:name="com.segugio.spike.SegugioDeviceAdminReceiver"
+136-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:125:13-55
+137            android:exported="true"
+137-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:128:13-36
+138            android:label="Segugio - Amministrazione dispositivo"
+138-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:126:13-66
+139            android:permission="android.permission.BIND_DEVICE_ADMIN" >
+139-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:127:13-70
+140            <meta-data
+140-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:129:13-131:65
+141                android:name="android.app.device_admin"
+141-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:130:17-56
+142                android:resource="@xml/device_admin_policies" />
+142-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:131:17-62
+143
+144            <intent-filter>
+144-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:132:13-134:29
+145                <action android:name="android.app.action.DEVICE_ADMIN_ENABLED" />
+145-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:133:17-82
+145-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:133:25-79
+146            </intent-filter>
+147        </receiver>
+148
+149        <!--
+150             Necessario per condividere il PDF esportato del diario (Segugio Plus)
+151             fuori dall'app, senza esporre direttamente i file interni.
+152        -->
+153        <provider
+154            android:name="androidx.core.content.FileProvider"
+154-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:140:13-62
+155            android:authorities="com.segugio.spike.fileprovider"
+155-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:141:13-64
+156            android:exported="false"
+156-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:142:13-37
+157            android:grantUriPermissions="true" >
+157-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:143:13-47
+158            <meta-data
+158-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:144:13-146:54
+159                android:name="android.support.FILE_PROVIDER_PATHS"
+159-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:145:17-67
+160                android:resource="@xml/file_paths" />
+160-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:146:17-51
+161        </provider>
+162
+163        <receiver
+163-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:149:9-151:40
+164            android:name="com.segugio.spike.reminder.AutoScanReceiver"
+164-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:150:13-54
+165            android:exported="false" />
+165-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:151:13-37
+166        <receiver
+166-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:153:9-162:20
+167            android:name="com.segugio.spike.widget.SegugioWidgetProvider"
+167-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:154:13-57
+168            android:exported="false" >
+168-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:155:13-37
+169            <intent-filter>
+169-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:156:13-158:29
+170                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+170-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:157:17-84
+170-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:157:25-81
+171            </intent-filter>
+172
+173            <meta-data
+173-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:159:13-161:63
+174                android:name="android.appwidget.provider"
+174-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:160:17-58
+175                android:resource="@xml/segugio_widget_info" />
+175-->/Users/sr/Downloads/segugio-project-v13/app/src/main/AndroidManifest.xml:161:17-60
+176        </receiver>
+177
+178        <!--
+179             Verifica 1: Accessibility Service (rileva SE ALTRE app lo usano, non serve dichiarare qui
+180             un servizio nostro per questa verifica - vedi MainActivity per la lettura)
+181        -->
+182
+183        <meta-data
+183-->[com.android.billingclient:billing:8.0.0] /Users/sr/.gradle/caches/8.13/transforms/cedef56d06363fafbea3c584aec2a907/transformed/billing-8.0.0/AndroidManifest.xml:22:9-24:37
+184            android:name="com.google.android.play.billingclient.version"
+184-->[com.android.billingclient:billing:8.0.0] /Users/sr/.gradle/caches/8.13/transforms/cedef56d06363fafbea3c584aec2a907/transformed/billing-8.0.0/AndroidManifest.xml:23:13-73
+185            android:value="8.0.0" />
+185-->[com.android.billingclient:billing:8.0.0] /Users/sr/.gradle/caches/8.13/transforms/cedef56d06363fafbea3c584aec2a907/transformed/billing-8.0.0/AndroidManifest.xml:24:13-34
+186
+187        <activity
+187-->[com.android.billingclient:billing:8.0.0] /Users/sr/.gradle/caches/8.13/transforms/cedef56d06363fafbea3c584aec2a907/transformed/billing-8.0.0/AndroidManifest.xml:26:9-30:75
+188            android:name="com.android.billingclient.api.ProxyBillingActivity"
+188-->[com.android.billingclient:billing:8.0.0] /Users/sr/.gradle/caches/8.13/transforms/cedef56d06363fafbea3c584aec2a907/transformed/billing-8.0.0/AndroidManifest.xml:27:13-78
+189            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+189-->[com.android.billingclient:billing:8.0.0] /Users/sr/.gradle/caches/8.13/transforms/cedef56d06363fafbea3c584aec2a907/transformed/billing-8.0.0/AndroidManifest.xml:28:13-96
+190            android:exported="false"
+190-->[com.android.billingclient:billing:8.0.0] /Users/sr/.gradle/caches/8.13/transforms/cedef56d06363fafbea3c584aec2a907/transformed/billing-8.0.0/AndroidManifest.xml:29:13-37
+191            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+191-->[com.android.billingclient:billing:8.0.0] /Users/sr/.gradle/caches/8.13/transforms/cedef56d06363fafbea3c584aec2a907/transformed/billing-8.0.0/AndroidManifest.xml:30:13-72
+192        <activity
+192-->[com.android.billingclient:billing:8.0.0] /Users/sr/.gradle/caches/8.13/transforms/cedef56d06363fafbea3c584aec2a907/transformed/billing-8.0.0/AndroidManifest.xml:31:9-35:75
+193            android:name="com.android.billingclient.api.ProxyBillingActivityV2"
+193-->[com.android.billingclient:billing:8.0.0] /Users/sr/.gradle/caches/8.13/transforms/cedef56d06363fafbea3c584aec2a907/transformed/billing-8.0.0/AndroidManifest.xml:32:13-80
+194            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+194-->[com.android.billingclient:billing:8.0.0] /Users/sr/.gradle/caches/8.13/transforms/cedef56d06363fafbea3c584aec2a907/transformed/billing-8.0.0/AndroidManifest.xml:33:13-96
+195            android:exported="false"
+195-->[com.android.billingclient:billing:8.0.0] /Users/sr/.gradle/caches/8.13/transforms/cedef56d06363fafbea3c584aec2a907/transformed/billing-8.0.0/AndroidManifest.xml:34:13-37
+196            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+196-->[com.android.billingclient:billing:8.0.0] /Users/sr/.gradle/caches/8.13/transforms/cedef56d06363fafbea3c584aec2a907/transformed/billing-8.0.0/AndroidManifest.xml:35:13-72
+197        <activity
+197-->[com.google.android.gms:play-services-base:18.5.0] /Users/sr/.gradle/caches/8.13/transforms/8f6e926727b276fab071c099283f829b/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:9-173
+198            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+198-->[com.google.android.gms:play-services-base:18.5.0] /Users/sr/.gradle/caches/8.13/transforms/8f6e926727b276fab071c099283f829b/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:19-85
+199            android:exported="false"
+199-->[com.google.android.gms:play-services-base:18.5.0] /Users/sr/.gradle/caches/8.13/transforms/8f6e926727b276fab071c099283f829b/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:146-170
+200            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+200-->[com.google.android.gms:play-services-base:18.5.0] /Users/sr/.gradle/caches/8.13/transforms/8f6e926727b276fab071c099283f829b/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:86-145
+201
+202        <meta-data
+202-->[com.google.android.gms:play-services-basement:18.4.0] /Users/sr/.gradle/caches/8.13/transforms/bf0f2822cc3c822718bed93d6af547c5/transformed/play-services-basement-18.4.0/AndroidManifest.xml:6:9-122
+203            android:name="com.google.android.gms.version"
+203-->[com.google.android.gms:play-services-basement:18.4.0] /Users/sr/.gradle/caches/8.13/transforms/bf0f2822cc3c822718bed93d6af547c5/transformed/play-services-basement-18.4.0/AndroidManifest.xml:6:20-65
+204            android:value="@integer/google_play_services_version" />
+204-->[com.google.android.gms:play-services-basement:18.4.0] /Users/sr/.gradle/caches/8.13/transforms/bf0f2822cc3c822718bed93d6af547c5/transformed/play-services-basement-18.4.0/AndroidManifest.xml:6:66-119
+205
+206        <provider
+206-->[androidx.emoji2:emoji2:1.3.0] /Users/sr/.gradle/caches/8.13/transforms/a168af836110ab899106e79e9b2d890e/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+207            android:name="androidx.startup.InitializationProvider"
+207-->[androidx.emoji2:emoji2:1.3.0] /Users/sr/.gradle/caches/8.13/transforms/a168af836110ab899106e79e9b2d890e/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+208            android:authorities="com.segugio.spike.androidx-startup"
+208-->[androidx.emoji2:emoji2:1.3.0] /Users/sr/.gradle/caches/8.13/transforms/a168af836110ab899106e79e9b2d890e/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+209            android:exported="false" >
+209-->[androidx.emoji2:emoji2:1.3.0] /Users/sr/.gradle/caches/8.13/transforms/a168af836110ab899106e79e9b2d890e/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+210            <meta-data
+210-->[androidx.emoji2:emoji2:1.3.0] /Users/sr/.gradle/caches/8.13/transforms/a168af836110ab899106e79e9b2d890e/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+211                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+211-->[androidx.emoji2:emoji2:1.3.0] /Users/sr/.gradle/caches/8.13/transforms/a168af836110ab899106e79e9b2d890e/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+212                android:value="androidx.startup" />
+212-->[androidx.emoji2:emoji2:1.3.0] /Users/sr/.gradle/caches/8.13/transforms/a168af836110ab899106e79e9b2d890e/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+213            <meta-data
+213-->[androidx.lifecycle:lifecycle-process:2.6.2] /Users/sr/.gradle/caches/8.13/transforms/fbfcc20ed426f97509aad317b5a6f45a/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:29:13-31:52
+214                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+214-->[androidx.lifecycle:lifecycle-process:2.6.2] /Users/sr/.gradle/caches/8.13/transforms/fbfcc20ed426f97509aad317b5a6f45a/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:30:17-78
+215                android:value="androidx.startup" />
+215-->[androidx.lifecycle:lifecycle-process:2.6.2] /Users/sr/.gradle/caches/8.13/transforms/fbfcc20ed426f97509aad317b5a6f45a/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:31:17-49
+216            <meta-data
+216-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sr/.gradle/caches/8.13/transforms/cf5c67ac67ababddafc8f2de865ee384/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+217                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+217-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sr/.gradle/caches/8.13/transforms/cf5c67ac67ababddafc8f2de865ee384/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+218                android:value="androidx.startup" />
+218-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sr/.gradle/caches/8.13/transforms/cf5c67ac67ababddafc8f2de865ee384/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+219        </provider>
+220
+221        <receiver
+221-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sr/.gradle/caches/8.13/transforms/cf5c67ac67ababddafc8f2de865ee384/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+222            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+222-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sr/.gradle/caches/8.13/transforms/cf5c67ac67ababddafc8f2de865ee384/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+223            android:directBootAware="false"
+223-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sr/.gradle/caches/8.13/transforms/cf5c67ac67ababddafc8f2de865ee384/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+224            android:enabled="true"
+224-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sr/.gradle/caches/8.13/transforms/cf5c67ac67ababddafc8f2de865ee384/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+225            android:exported="true"
+225-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sr/.gradle/caches/8.13/transforms/cf5c67ac67ababddafc8f2de865ee384/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+226            android:permission="android.permission.DUMP" >
+226-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sr/.gradle/caches/8.13/transforms/cf5c67ac67ababddafc8f2de865ee384/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+227            <intent-filter>
+227-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sr/.gradle/caches/8.13/transforms/cf5c67ac67ababddafc8f2de865ee384/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+228                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+228-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sr/.gradle/caches/8.13/transforms/cf5c67ac67ababddafc8f2de865ee384/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+228-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sr/.gradle/caches/8.13/transforms/cf5c67ac67ababddafc8f2de865ee384/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+229            </intent-filter>
+230            <intent-filter>
+230-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sr/.gradle/caches/8.13/transforms/cf5c67ac67ababddafc8f2de865ee384/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+231                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+231-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sr/.gradle/caches/8.13/transforms/cf5c67ac67ababddafc8f2de865ee384/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+231-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sr/.gradle/caches/8.13/transforms/cf5c67ac67ababddafc8f2de865ee384/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+232            </intent-filter>
+233            <intent-filter>
+233-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sr/.gradle/caches/8.13/transforms/cf5c67ac67ababddafc8f2de865ee384/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+234                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+234-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sr/.gradle/caches/8.13/transforms/cf5c67ac67ababddafc8f2de865ee384/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+234-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sr/.gradle/caches/8.13/transforms/cf5c67ac67ababddafc8f2de865ee384/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+235            </intent-filter>
+236            <intent-filter>
+236-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sr/.gradle/caches/8.13/transforms/cf5c67ac67ababddafc8f2de865ee384/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+237                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+237-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sr/.gradle/caches/8.13/transforms/cf5c67ac67ababddafc8f2de865ee384/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+237-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sr/.gradle/caches/8.13/transforms/cf5c67ac67ababddafc8f2de865ee384/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+238            </intent-filter>
+239        </receiver>
+240
+241        <service
+241-->[com.google.android.datatransport:transport-backend-cct:3.1.8] /Users/sr/.gradle/caches/8.13/transforms/598d8a4e18c41dd3693f9998c341e557/transformed/transport-backend-cct-3.1.8/AndroidManifest.xml:28:9-34:19
+242            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+242-->[com.google.android.datatransport:transport-backend-cct:3.1.8] /Users/sr/.gradle/caches/8.13/transforms/598d8a4e18c41dd3693f9998c341e557/transformed/transport-backend-cct-3.1.8/AndroidManifest.xml:29:13-103
+243            android:exported="false" >
+243-->[com.google.android.datatransport:transport-backend-cct:3.1.8] /Users/sr/.gradle/caches/8.13/transforms/598d8a4e18c41dd3693f9998c341e557/transformed/transport-backend-cct-3.1.8/AndroidManifest.xml:30:13-37
+244            <meta-data
+244-->[com.google.android.datatransport:transport-backend-cct:3.1.8] /Users/sr/.gradle/caches/8.13/transforms/598d8a4e18c41dd3693f9998c341e557/transformed/transport-backend-cct-3.1.8/AndroidManifest.xml:31:13-33:39
+245                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+245-->[com.google.android.datatransport:transport-backend-cct:3.1.8] /Users/sr/.gradle/caches/8.13/transforms/598d8a4e18c41dd3693f9998c341e557/transformed/transport-backend-cct-3.1.8/AndroidManifest.xml:32:17-94
+246                android:value="cct" />
+246-->[com.google.android.datatransport:transport-backend-cct:3.1.8] /Users/sr/.gradle/caches/8.13/transforms/598d8a4e18c41dd3693f9998c341e557/transformed/transport-backend-cct-3.1.8/AndroidManifest.xml:33:17-36
+247        </service>
+248        <service
+248-->[com.google.android.datatransport:transport-runtime:3.1.8] /Users/sr/.gradle/caches/8.13/transforms/5cb5432403497dcb2578ee1f17443e5c/transformed/transport-runtime-3.1.8/AndroidManifest.xml:26:9-30:19
+249            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+249-->[com.google.android.datatransport:transport-runtime:3.1.8] /Users/sr/.gradle/caches/8.13/transforms/5cb5432403497dcb2578ee1f17443e5c/transformed/transport-runtime-3.1.8/AndroidManifest.xml:27:13-117
+250            android:exported="false"
+250-->[com.google.android.datatransport:transport-runtime:3.1.8] /Users/sr/.gradle/caches/8.13/transforms/5cb5432403497dcb2578ee1f17443e5c/transformed/transport-runtime-3.1.8/AndroidManifest.xml:28:13-37
+251            android:permission="android.permission.BIND_JOB_SERVICE" >
+251-->[com.google.android.datatransport:transport-runtime:3.1.8] /Users/sr/.gradle/caches/8.13/transforms/5cb5432403497dcb2578ee1f17443e5c/transformed/transport-runtime-3.1.8/AndroidManifest.xml:29:13-69
+252        </service>
+253
+254        <receiver
+254-->[com.google.android.datatransport:transport-runtime:3.1.8] /Users/sr/.gradle/caches/8.13/transforms/5cb5432403497dcb2578ee1f17443e5c/transformed/transport-runtime-3.1.8/AndroidManifest.xml:32:9-34:40
+255            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+255-->[com.google.android.datatransport:transport-runtime:3.1.8] /Users/sr/.gradle/caches/8.13/transforms/5cb5432403497dcb2578ee1f17443e5c/transformed/transport-runtime-3.1.8/AndroidManifest.xml:33:13-132
+256            android:exported="false" />
+256-->[com.google.android.datatransport:transport-runtime:3.1.8] /Users/sr/.gradle/caches/8.13/transforms/5cb5432403497dcb2578ee1f17443e5c/transformed/transport-runtime-3.1.8/AndroidManifest.xml:34:13-37
+257    </application>
+258
+259</manifest>

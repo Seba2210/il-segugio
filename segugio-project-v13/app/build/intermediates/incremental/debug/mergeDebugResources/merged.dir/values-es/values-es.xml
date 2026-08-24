@@ -1,0 +1,574 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="urn:oasis:names:tc:xliff:document:1.2" xmlns:ns2="http://schemas.android.com/tools">
+    <plurals name="mtrl_badge_content_description">
+    <item quantity="one">%d notificación nueva</item>
+    <item quantity="other">%d notificaciones nuevas</item>
+  </plurals>
+    <string msgid="5976598919945601918" name="abc_action_bar_home_description">"Ir a inicio"</string>
+    <string msgid="8388173803310557296" name="abc_action_bar_up_description">"Desplazarse hacia arriba"</string>
+    <string msgid="3937310113216875497" name="abc_action_menu_overflow_description">"Más opciones"</string>
+    <string msgid="4692188335987374352" name="abc_action_mode_done">"Hecho"</string>
+    <string msgid="1189761859438369441" name="abc_activity_chooser_view_see_all">"Ver todo"</string>
+    <string msgid="2165779757652331008" name="abc_activitychooserview_choose_application">"Seleccionar una aplicación"</string>
+    <string msgid="4215997306490295099" name="abc_capital_off">"DESACTIVADO"</string>
+    <string msgid="884982626291842264" name="abc_capital_on">"ACTIVADO"</string>
+    <string msgid="8833365367933412986" name="abc_menu_alt_shortcut_label">"Alt +"</string>
+    <string msgid="2223301931652355242" name="abc_menu_ctrl_shortcut_label">"Ctrl +"</string>
+    <string msgid="838001238306846836" name="abc_menu_delete_shortcut_label">"Suprimir"</string>
+    <string msgid="7986526966204849475" name="abc_menu_enter_shortcut_label">"Intro"</string>
+    <string msgid="375214403600139847" name="abc_menu_function_shortcut_label">"Función +"</string>
+    <string msgid="4192209724446364286" name="abc_menu_meta_shortcut_label">"Meta +"</string>
+    <string msgid="4741552369836443843" name="abc_menu_shift_shortcut_label">"Mayús +"</string>
+    <string msgid="5473865519181928982" name="abc_menu_space_shortcut_label">"Espacio"</string>
+    <string msgid="6180552449598693998" name="abc_menu_sym_shortcut_label">"Sym +"</string>
+    <string msgid="5520303668377388990" name="abc_prepend_shortcut_label">"Menú +"</string>
+    <string msgid="7208076849092622260" name="abc_search_hint">"Buscar…"</string>
+    <string msgid="3741173234950517107" name="abc_searchview_description_clear">"Borrar consulta"</string>
+    <string msgid="693312494995508443" name="abc_searchview_description_query">"Consulta de búsqueda"</string>
+    <string msgid="3417662926640357176" name="abc_searchview_description_search">"Buscar"</string>
+    <string msgid="1486535517437947103" name="abc_searchview_description_submit">"Enviar consulta"</string>
+    <string msgid="2293578557972875415" name="abc_searchview_description_voice">"Búsqueda por voz"</string>
+    <string msgid="8875138169939072951" name="abc_shareactionprovider_share_with">"Compartir con"</string>
+    <string msgid="9055268688411532828" name="abc_shareactionprovider_share_with_application">"Compartir con <ns1:g id="APPLICATION_NAME">%s</ns1:g>"</string>
+    <string msgid="1656852541809559762" name="abc_toolbar_collapse_description">"Ocultar"</string>
+    <string name="anti_forzatura_disable_confirm">Desactivar</string>
+    <string name="anti_forzatura_disable_message">El teléfono ya no se borrará solo después de demasiados códigos incorrectos. Puedes volver a activarla en cualquier momento desde aquí, con un toque.</string>
+    <string name="anti_forzatura_disable_title">¿Desactivar la protección antiataque de fuerza bruta?</string>
+    <string name="anti_forzatura_prewarning_checkbox">Entiendo que puedo perder todos los datos del teléfono y tengo una copia de seguridad</string>
+    <string name="anti_forzatura_prewarning_continue">Continuar</string>
+    <string name="anti_forzatura_prewarning_message">Si activas esta protección, tras %1$d códigos incorrectos seguidos el teléfono se borrará POR COMPLETO: fotos, contactos, mensajes, apps de otros bancos, documentos, todo. No hay forma de deshacer el borrado una vez ocurrido. Asegúrate de tener una copia de seguridad verificada antes de continuar.</string>
+    <string name="anti_forzatura_prewarning_title">Antes de continuar</string>
+    <string name="app_name">Segugio Spike</string>
+    <string name="autoblocker_guide_app_da_fonti_autorizzate">• Apps de fuentes no autorizadas (solo Play Store/Galaxy Store)\n• Comandos enviados por cable USB desde ordenadores o cargadores desconocidos\n• Imágenes potencialmente peligrosas en apps de mensajería\n• Actualizaciones de software no oficiales</string>
+    <string name="autoblocker_guide_apri_sicurezza_privacy">Abrir Seguridad y privacidad</string>
+    <string name="autoblocker_guide_blocco_automatico_solo_samsung">Bloqueo Automático (solo Samsung)</string>
+    <string name="autoblocker_guide_come_trovarlo">Cómo encontrarlo</string>
+    <string name="autoblocker_guide_cosa_blocca_tutto_insieme">Qué bloquea, todo junto</string>
+    <string name="autoblocker_guide_funzione_massima_protezione_gia">Una función de máxima protección ya incluida en los teléfonos Samsung más recientes (One UI 6.1 y posteriores). Si tu teléfono no es Samsung, esta función puede simplemente no existir: no es un error de Segugio, es una decisión de ese fabricante.</string>
+    <string name="autoblocker_guide_google_pixel_play_protect">• Google Pixel: Play Protect ya está siempre activo por sí solo\n• Xiaomi: busca "Protección" o "Permisos de seguridad" dentro de "Contraseñas y seguridad"\n• OnePlus/Oppo: busca "Protección de privacidad" dentro de "Privacidad"</string>
+    <string name="autoblocker_guide_hai_samsung">¿No tienes un Samsung?</string>
+    <string name="autoblocker_guide_i_nomi_esatti_cambiano">Los nombres exactos cambian a menudo de una actualización a otra: si no encuentras nada parecido, no pasa nada - Segugio ya comprueba las piezas individuales (Depuración USB/ADB, teclado, sideloading) con sus otros botones.</string>
+    <string name="autoblocker_guide_quot_blocco_automatico_quot">"Bloqueo Automático" con este nombre solo existe en los Samsung: ningún otro fabricante lo llama así, porque es idea suya. Los demás teléfonos tienen las mismas piezas, pero repartidas en sitios distintos en vez de un único interruptor:</string>
+    <string name="autoblocker_guide_segugio_ti_porta_direttamente">Segugio te lleva directamente a la página "Seguridad y privacidad": desplázate hasta "Más ajustes de seguridad" y busca "Bloqueo automático" (o "Auto Blocker" si el teléfono está en inglés).</string>
+    <string name="backup_guide_alcuni_telefoni_offrono_quot">Algunos teléfonos ofrecen una "frase de recuperación" separada solo para la copia de seguridad, aún más segura que el PIN normal: si la ves entre las opciones, vale la pena configurarla y guardarla en un lugar seguro (nunca como foto en el propio teléfono).</string>
+    <string name="backup_guide_apri_le_impostazioni_backup">Abrir ajustes de copia de seguridad</string>
+    <string name="backup_guide_backup_cloud_cifratura">Copia de seguridad en la nube y cifrado</string>
+    <string name="backup_guide_backup_telefono_e_cifrato">Si la copia de seguridad del teléfono no está cifrada, sigue siendo un punto débil silencioso aunque todas las demás protecciones estén activas.</string>
+    <string name="backup_guide_cifratura_end_to_end">El cifrado de extremo a extremo de la copia de seguridad es automático, pero SOLO si el teléfono ya tiene un PIN, patrón o contraseña de bloqueo de pantalla configurados. Si aún no lo tienes, Segugio te recomienda configurarlo antes que nada.</string>
+    <string name="backup_guide_impostazioni_google_backup_su">Ajustes → Google → Copia de seguridad (en algunos teléfonos: Ajustes → Sistema → Copia de seguridad). Comprueba que "Copia de seguridad de Google One" esté activada.</string>
+    <string name="backup_guide_livello_extra_disponibile">3. Un nivel extra (si está disponible)</string>
+    <string name="backup_guide_trovare_le_impostazioni_backup">1. Encontrar los ajustes de copia de seguridad</string>
+    <string name="backup_guide_verificare_cifratura">2. Verificar el cifrado</string>
+    <string name="bottomsheet_action_collapse">Ocultar la hoja inferior</string>
+    <string name="bottomsheet_action_expand">Mostrar la hoja inferior</string>
+    <string name="bottomsheet_action_expand_halfway">Desplegar hasta la mitad</string>
+    <string name="bottomsheet_drag_handle_clicked">Controlador de arrastre tocado dos veces</string>
+    <string name="bottomsheet_drag_handle_content_description">Controlador de arrastre</string>
+    <string msgid="881409763997275156" name="call_notification_answer_action">"Responder"</string>
+    <string msgid="8793775615905189152" name="call_notification_answer_video_action">"Vídeo"</string>
+    <string msgid="3229508546291798546" name="call_notification_decline_action">"Rechazar"</string>
+    <string msgid="2659457946726154263" name="call_notification_hang_up_action">"Colgar"</string>
+    <string msgid="6107532579223922871" name="call_notification_incoming_text">"Llamada entrante"</string>
+    <string msgid="8623827134497363134" name="call_notification_ongoing_text">"Llamada en curso"</string>
+    <string msgid="59049573811482460" name="call_notification_screening_text">"Filtrando una llamada entrante"</string>
+    <string name="character_counter_content_description">Caracteres introducidos: %1$d de %2$d</string>
+    <string name="character_counter_overflowed_content_description">Límite de caracteres superado (%1$d de %2$d)</string>
+    <string name="check_2g_consequence">las redes 2G son más fáciles de interceptar con antenas falsas (los llamados IMSI-catcher).</string>
+    <string name="check_2g_explanation">El 2G es una red de radio más antigua y menos protegida que las demás.</string>
+    <string name="check_2g_title">Desactivación de red 2G</string>
+    <string name="check_accessibility_consequence">una app con este permiso podría leer todo lo que ves y simular toques en tu lugar.</string>
+    <string name="check_accessibility_explanation">El vector más usado por los troyanos bancarios reales: un servicio con este permiso puede leer la pantalla.</string>
+    <string name="check_accessibility_title">Ningún servicio de Accesibilidad sospechoso</string>
+    <string name="check_adb_consequence">un ordenador no autorizado conectado por cable podría enviar comandos al teléfono.</string>
+    <string name="check_adb_explanation">Puertos de servicio útiles para programadores, pero innecesarios (y arriesgados) para el uso diario.</string>
+    <string name="check_adb_title">Depuración USB y Opciones de desarrollador apagadas</string>
+    <string name="check_anti_forzatura_consequence">quien robe el teléfono tiene intentos ilimitados para adivinar el código.</string>
+    <string name="check_anti_forzatura_explanation">Tras demasiados códigos de desbloqueo incorrectos seguidos, el teléfono se restablece solo.</string>
+    <string name="check_anti_forzatura_title">Protección antiataque de fuerza bruta</string>
+    <string name="check_autoblocker_consequence">pierdes varias protecciones extra que se activarían con un solo toque (solo en Samsung).</string>
+    <string name="check_autoblocker_explanation">Una protección de Samsung que agrupa varias en un solo interruptor.</string>
+    <string name="check_autoblocker_title">Bloqueo Automático activo (solo Samsung)</string>
+    <string name="check_backup_consequence">una copia de seguridad sin cifrar podría exponer tus datos si la cuenta en la nube se viera comprometida.</string>
+    <string name="check_backup_explanation">Verifica si la copia de seguridad del teléfono está protegida con cifrado de extremo a extremo.</string>
+    <string name="check_backup_title">Copia de seguridad en la nube cifrada</string>
+    <string name="check_hidden_apps_consequence">%1$d app(s) aparecen instaladas sin icono: %2$s. Podría ser inofensivo (componentes en segundo plano), pero vale la pena comprobarlo.</string>
+    <string name="check_hidden_apps_explanation">Apps instaladas pero sin icono visible en el cajón de apps.</string>
+    <string name="check_hidden_apps_title">Ninguna app oculta (sin icono)</string>
+    <string name="check_keyboard_consequence">un teclado que no es de confianza podría registrar todo lo que escribes, contraseñas incluidas.</string>
+    <string name="check_keyboard_explanation">El teclado que estás usando para escribir: puede que aún no esté reconocido como de confianza.</string>
+    <string name="check_keyboard_title">Teclado de confianza</string>
+    <string name="check_lockscreen_consequence">cualquiera que encuentre o robe el teléfono entra de inmediato, sin tener que adivinar nada.</string>
+    <string name="check_lockscreen_explanation">Un PIN, una contraseña, un patrón o una huella para desbloquear el teléfono.</string>
+    <string name="check_lockscreen_title">Bloqueo de pantalla configurado</string>
+    <string name="check_network_consequence">alguien cerca podría interceptar el tráfico no protegido de otras apps.</string>
+    <string name="check_network_explanation">La red a la que estás conectado tiene contraseña, o tienes un túnel VPN activo.</string>
+    <string name="check_network_title">Red protegida (Wi-Fi seguro o VPN activa)</string>
+    <string name="check_network_unknown_explanation">En algunos teléfonos más antiguos (Android 10 y 10.1), este control podría no ser capaz de detectar si la red a la que estás conectado es abierta o protegida. No es un error del Segugio: es una limitación de esas versiones de Android.</string>
+    <string name="check_overlay_consequence">una app con este permiso podría mostrar una pantalla falsa sobre la real (p. ej. un falso inicio de sesión).</string>
+    <string name="check_overlay_explanation">El permiso para dibujar sobre otras apps, usado por los ataques de superposición/tapjacking.</string>
+    <string name="check_overlay_title">Ninguna app con permiso de superposición</string>
+    <string name="check_owner_code_consequence">Segugio no puede verificar tu identidad tras un largo silencio del teléfono.</string>
+    <string name="check_owner_code_explanation">Un código que solo tú conoces, usado para confirmar que eres tú tras una larga inactividad.</string>
+    <string name="check_owner_code_title">Código de propietario configurado</string>
+    <string name="check_permission_map_consequence">podrías no recordar qué apps tienen acceso a cosas como el micrófono, la cámara o la ubicación precisa.</string>
+    <string name="check_permission_map_found_explanation">%1$d tipos de permisos peligrosos están concedidos a %2$d app(s) de terceros en total.</string>
+    <string name="check_permission_map_none_explanation">Ninguna app de terceros tiene permisos peligrosos activos (SMS, micrófono, cámara, ubicación, contactos).</string>
+    <string name="check_permission_map_title">Mapa de permisos peligrosos</string>
+    <string name="check_play_protect_consequence">el teléfono ya no escanea las apps que instalas, ni siquiera las más obviamente peligrosas.</string>
+    <string name="check_play_protect_explanation">El control automático que escanea cada app que instalas, incluso fuera de la Play Store.</string>
+    <string name="check_play_protect_no_gms_consequence">sin Google Play Services, tendrás que comprobar tú mismo las apps que instalas, con más atención.</string>
+    <string name="check_play_protect_no_gms_explanation">El teléfono no tiene Google Play Services: puede ser un dispositivo sin Google, no necesariamente un problema.</string>
+    <string name="check_play_protect_title">Google Play Protect activo</string>
+    <string name="check_play_protect_unknown_explanation">No pudimos verificar si Play Protect está activo en este teléfono (puede ocurrir tras una actualización de Google Play Services). Compruébalo tú mismo directamente.</string>
+    <string name="check_private_space_consequence">el contenido más delicado permanece en la galería/apps normales, visible para cualquiera que desbloquee el teléfono.</string>
+    <string name="check_private_space_explanation">Una habitación blindada del teléfono para fotos, documentos y apps más delicadas.</string>
+    <string name="check_private_space_title">Carpeta Segura / Espacio Privado activado</string>
+    <string name="check_reminder_consequence">un spyware avanzado que solo vive en la memoria del teléfono encendido podría permanecer activo más tiempo.</string>
+    <string name="check_reminder_explanation">Un recordatorio amable para apagar y encender el teléfono cada día.</string>
+    <string name="check_reminder_title">Recordatorio de apagar y encender programado</string>
+    <string name="check_secure_comms_consequence">tus mensajes solo pasan por servicios menos protegidos.</string>
+    <string name="check_secure_comms_explanation">Una app de mensajería cifrada de extremo a extremo (Signal, Threema, Proton, Tutanota, FlowCrypt).</string>
+    <string name="check_secure_comms_title">Al menos una app de comunicación segura instalada</string>
+    <string name="check_spyware_consequence">se encontró al menos una app que coincide con una marca de spyware conocida: %1$s.</string>
+    <string name="check_spyware_explanation">Un control por nombre contra marcas de spyware comerciales conocidas y difundidas (p. ej. mSpy, FlexiSPY).</string>
+    <string name="check_spyware_title">Ningún spyware conocido detectado por nombre</string>
+    <string name="check_suspicious_admin_consequence">%1$d app(s) de terceros tienen este privilegio: %2$s. Pueden bloquear el teléfono o borrar sus datos de forma remota.</string>
+    <string name="check_suspicious_admin_explanation">Apps de terceros (no del sistema) con privilegios de administrador del teléfono.</string>
+    <string name="check_suspicious_admin_title">Ningún administrador de dispositivo sospechoso</string>
+    <string name="clear_text_end_icon_content_description">Borrar texto</string>
+    <string msgid="2523291102206661146" name="common_google_play_services_enable_button">Habilitar</string>
+    <string msgid="227660514972886228" name="common_google_play_services_enable_text">%1$s no funcionará hasta que no habilites Servicios de Google Play.</string>
+    <string msgid="5122002158466380389" name="common_google_play_services_enable_title">Habilita Servicios de Google Play</string>
+    <string msgid="7153882981874058840" name="common_google_play_services_install_button">Instalar</string>
+    <string name="common_google_play_services_install_text">%1$s no se ejecutará si los Servicios de Google Play no están instalados en tu dispositivo.</string>
+    <string msgid="7215213145546190223" name="common_google_play_services_install_title">Descargar Servicios de Google Play</string>
+    <string name="common_google_play_services_notification_channel_name">Disponibilidad Servicios de Google Play</string>
+    <string name="common_google_play_services_notification_ticker">Error de Servicios de Google Play</string>
+    <string name="common_google_play_services_unknown_issue">La aplicación %1$s tiene problemas con los Servicios de Google Play. Vuelve a intentarlo.</string>
+    <string name="common_google_play_services_unsupported_text">No es posible ejecutar la aplicación %1$s sin los Servicios de Google Play, que no son compatibles con tu dispositivo.</string>
+    <string msgid="6556509956452265614" name="common_google_play_services_update_button">Actualizar</string>
+    <string msgid="9053896323427875356" name="common_google_play_services_update_text">%1$s no funcionará hasta que no actualices Servicios de Google Play.</string>
+    <string msgid="6006316683626838685" name="common_google_play_services_update_title">Actualiza Servicios de Google Play</string>
+    <string name="common_google_play_services_updating_text">%1$s no se ejecutará hasta que finalice la actualización en curso de Servicios de Google Play.</string>
+    <string name="common_google_play_services_wear_update_text">Se necesita una nueva versión de Servicios de Google Play. Se actualizará en breve.</string>
+    <string name="common_open_on_phone">Abrir en teléfono</string>
+    <string name="common_signin_button_text">Iniciar sesión</string>
+    <string name="common_signin_button_text_long">Iniciar sesión con Google</string>
+    <string msgid="5912733858573823945" name="confirm_device_credential_password">"Usar contraseña"</string>
+    <string name="dashboard_btn_anti_forzatura_active">Protección antiataque de fuerza bruta: ACTIVA ✅ (toca para desactivar)</string>
+    <string name="dashboard_btn_auto_scan_active">Controles automáticos activos ✓</string>
+    <string name="dashboard_btn_autoblocker_guide">Bloqueo Automático (Samsung)</string>
+    <string name="dashboard_btn_backup_guide">Ir a la copia de seguridad en la nube</string>
+    <string name="dashboard_btn_check_accessibility">Comprobar servicios de Accesibilidad</string>
+    <string name="dashboard_btn_check_bluetooth_nfc">Comprobar Bluetooth y NFC</string>
+    <string name="dashboard_btn_check_keyboard">Comprobar el teclado activo</string>
+    <string name="dashboard_btn_check_overlay">Comprobar apps con permiso de superposición</string>
+    <string name="dashboard_btn_check_secure_comms">Comprobar comunicaciones seguras</string>
+    <string name="dashboard_btn_check_sideloading">Comprobar Depuración USB/ADB</string>
+    <string name="dashboard_btn_check_vpn">Comprobar si el túnel VPN está activo</string>
+    <string name="dashboard_btn_check_wifi">Comprobar seguridad del Wi-Fi</string>
+    <string name="dashboard_btn_disable_2g">Ir a desactivar red 2G</string>
+    <string name="dashboard_btn_enable_anti_forzatura">Activar protección antiataque de fuerza bruta</string>
+    <string name="dashboard_btn_gmail_guide">Guía: proteger Gmail</string>
+    <string name="dashboard_btn_open_diary">Abrir el diario</string>
+    <string name="dashboard_btn_private_space">Ir a Carpeta Segura / Espacio Privado</string>
+    <string name="dashboard_btn_protection_score">Tu nivel de protección</string>
+    <string name="dashboard_btn_scan_now">Ejecutar un control ahora</string>
+    <string name="dashboard_btn_schedule_auto_scan">Activar controles automáticos (cada día)</string>
+    <string name="dashboard_btn_schedule_reminder">Programar recordatorio (cada día)</string>
+    <string name="dashboard_btn_schedule_scan_reminder">Recordatorio de control (cada 2 días)</string>
+    <string name="dashboard_btn_segugio_plus">🐕 Segugio Plus</string>
+    <string name="dashboard_btn_set_owner_code">Establecer código de propietario</string>
+    <string name="dashboard_btn_simulate_inactivity">Comprueba si recuerdas tu código de propietario</string>
+    <string name="dashboard_btn_smishing_guide">Guía: reconocer SMS y códigos QR sospechosos</string>
+    <string name="dashboard_btn_tracker_guide">Ir al detector de rastreadores</string>
+    <string name="dashboard_header_comunicazioni">▸ Comunicaciones seguras</string>
+    <string name="dashboard_header_controlli_rapidi">▸ Acciones rápidas</string>
+    <string name="dashboard_header_minacce">▸ Amenazas y permisos</string>
+    <string name="dashboard_header_sicurezza">▸ Seguridad avanzada</string>
+    <string name="dashboard_headline">Todo tranquilo</string>
+    <string name="dashboard_subheadline">Segugio te está vigilando ahora con discreción.</string>
+    <string msgid="4776854077120974966" name="default_error_msg">"Error desconocido"</string>
+    <string name="diary_accessibility_found">Control de Accesibilidad: activo %1$s - máxima prioridad, comprueba ya si lo activaste tú.</string>
+    <string name="diary_accessibility_none">Control de Accesibilidad: ningún servicio activo, todo tranquilo.</string>
+    <string name="diary_ancora_nessuna_voce_usa">Todavía no hay entradas: usa la app y vuelve más tarde.</string>
+    <string name="diary_anti_forzatura_activated">Protección antiataque de fuerza bruta activada: reinicio tras %1$d códigos incorrectos.</string>
+    <string name="diary_anti_forzatura_deactivated">Has desactivado la protección antiataque de fuerza bruta.</string>
+    <string name="diary_anti_forzatura_failed">No se pudo activar el umbral antiataque de fuerza bruta en este dispositivo (por verificar).</string>
+    <string name="diary_auto_scan_clean">Control automático: todo tranquilo, ninguna app nueva.</string>
+    <string name="diary_auto_scan_found">Control automático: %1$d app(s) no reconocida(s) (%2$s).</string>
+    <string name="diary_bluetooth_nfc">Control de Bluetooth/NFC: %1$s</string>
+    <string name="diary_diario_segugio">El diario de Segugio</string>
+    <string name="diary_entry_oggi">Hoy, 09:14</string>
+    <string name="diary_entry_testo_della_voce">Texto de la entrada</string>
+    <string name="diary_export_empty">El diario está vacío: no hay nada que exportar.</string>
+    <string name="diary_export_error">No se pudo crear el PDF. Inténtalo de nuevo.</string>
+    <string name="diary_export_pdf">Exportar PDF</string>
+    <string name="diary_export_share_title">Compartir el diario del Segugio</string>
+    <string name="diary_export_unencrypted_continue">Entendido, continuar</string>
+    <string name="diary_export_unencrypted_message">El diario dentro de la app está protegido, pero el archivo PDF que estás a punto de crear NO: una vez compartido (correo, chat, guardado en el teléfono) cualquiera que acceda a él puede leerlo. Consérvalo con cuidado y elimínalo cuando ya no lo necesites.</string>
+    <string name="diary_export_unencrypted_title">Atención: el PDF no está cifrado</string>
+    <string name="diary_guided_2g">Guiado a los ajustes de red para valorar la desactivación del 2G.</string>
+    <string name="diary_guided_autoblocker">Guiado a Bloqueo Automático (función Samsung) para una protección de máxima seguridad.</string>
+    <string name="diary_guided_backup">Guiado a los ajustes de copia de seguridad en la nube para verificar el cifrado.</string>
+    <string name="diary_guided_private_space">Guiado a la Carpeta Segura / Espacio Privado para proteger las apps más delicadas.</string>
+    <string name="diary_guided_tracker">Guiado a los ajustes de seguridad para el detector de rastreadores desconocidos.</string>
+    <string name="diary_keyboard_trusted">Control de teclado: el activo es de confianza.</string>
+    <string name="diary_keyboard_untrusted">Control de teclado: el activo no está entre los reconocidos, por verificar.</string>
+    <string name="diary_overlay_found">Control de superposición: revisando el permiso de superposición de: %1$s</string>
+    <string name="diary_overlay_none">Control de superposición: ninguna app sospechosa, todo tranquilo.</string>
+    <string name="diary_owner_verification_failed">Control tras inactividad: %1$s Pantalla bloqueada por seguridad; un restablecimiento definitivo seguiría tras 24 horas, aún no implementado en este spike.</string>
+    <string name="diary_owner_verification_success">Control tras inactividad: verificación completada correctamente.</string>
+    <string name="diary_pdf_generated_on">Generado el %1$s</string>
+    <string name="diary_pdf_title">Diario del Segugio</string>
+    <string name="diary_restart_reminder_shown">Recordatorio de apagar y encender mostrado.</string>
+    <string name="diary_scan_reminder_shown">Recordatorio de control periódico mostrado.</string>
+    <string name="diary_secure_comms">Control de comunicaciones seguras: %1$d app(s) reconocida(s) instalada(s).</string>
+    <string name="diary_sideloading_off">Control de Depuración USB/ADB: todo apagado, todo tranquilo.</string>
+    <string name="diary_sideloading_on">Control de Depuración USB/ADB: activo. Si no lo necesitas para trabajar, mejor desactivarlo.</string>
+    <string name="diary_usb_cable_detected">Cable USB no reconocido conectado: aviso mostrado.</string>
+    <string name="diary_vpn_active">Control de VPN: túnel activo, conexión protegida.</string>
+    <string name="diary_vpn_inactive">Control de VPN: ningún túnel activo. Se recomienda activarlo en redes públicas.</string>
+    <string name="diary_wifi_not_connected">Control de Wi-Fi: ninguna red Wi-Fi conectada.</string>
+    <string name="diary_wifi_open">Control de Wi-Fi: red abierta sin contraseña detectada, se recomienda la VPN.</string>
+    <string name="diary_wifi_secured">Control de Wi-Fi: red protegida con contraseña.</string>
+    <string name="diary_wifi_unknown">Control de Wi-Fi: estado no verificable en este dispositivo.</string>
+    <string name="error_a11y_label">Error: no válida</string>
+    <string name="error_icon_content_description">Error</string>
+    <string name="explain_dialog_continue">Continuar</string>
+    <string name="explain_dialog_dont_show_again">No mostrar esta explicación de nuevo</string>
+    <string name="exposed_dropdown_menu_content_description">Mostrar menú desplegable</string>
+    <string msgid="1072308044213194243" name="fingerprint_dialog_touch_sensor">"Toca sensor huellas digitales"</string>
+    <string msgid="8216738333501875566" name="fingerprint_error_hw_not_available">"El hardware de huella digital no está disponible."</string>
+    <string msgid="6306988885793029438" name="fingerprint_error_hw_not_present">"El dispositivo no tiene ningún sensor de huellas digitales"</string>
+    <string msgid="7291787166416782245" name="fingerprint_error_lockout">"Has realizado demasiados intentos. Vuelve a probar más tarde."</string>
+    <string msgid="7520712796891883488" name="fingerprint_error_no_fingerprints">"No se ha registrado ninguna huella digital."</string>
+    <string msgid="7627716295344353987" name="fingerprint_error_user_canceled">"El usuario ha cancelado la operación de huella digital."</string>
+    <string msgid="3873359464293253009" name="fingerprint_not_recognized">"No se reconoce"</string>
+    <string msgid="3791785319221634505" name="generic_error_no_device_credential">"No se ha definido el PIN, el patrón o la contraseña."</string>
+    <string msgid="1807436368654974044" name="generic_error_no_keyguard">"Este dispositivo no admite PINs, patrones ni contraseñas."</string>
+    <string msgid="7309881387583143581" name="generic_error_user_canceled">"El usuario ha cancelado la autenticación."</string>
+    <string name="gmail_flowcrypt_installed">FlowCrypt está instalado. ✅</string>
+    <string name="gmail_flowcrypt_not_installed">FlowCrypt no parece estar instalado.</string>
+    <string name="gmail_go_play_store_flowcrypt">Ir a Play Store para FlowCrypt</string>
+    <string name="gmail_guide_apri_flowcrypt">Abrir FlowCrypt</string>
+    <string name="gmail_guide_apri_gmail">Abrir Gmail</string>
+    <string name="gmail_guide_apri_nuovo_messaggio_gmail">1. Abre un mensaje nuevo en Gmail\n2. Toca el icono de candado/reloj abajo\n3. Configura la caducidad y un posible código SMS\n4. Envía</string>
+    <string name="gmail_guide_blocca_inoltro_copia_stampa">Bloquea el reenvío, la copia y la impresión, y permite poner una caducidad al mensaje. No es cifrado de extremo a extremo: Google puede seguir leyendo el contenido.</string>
+    <string name="gmail_guide_due_livelli_differenza_importante">Dos niveles, con una diferencia importante que hay que entender antes de elegir.</string>
+    <string name="gmail_guide_installa_l_estensione_app">1. Instala la extensión/app FlowCrypt (de código abierto)\n2. Genera tu par de claves pública/privada\n3. Comparte solo la clave pública: la privada nunca, ni siquiera con Segugio\n4. El destinatario también necesita una clave pública</string>
+    <string name="gmail_guide_livello_modalita_riservata">Nivel 1 — Modo confidencial</string>
+    <string name="gmail_guide_livello_pgp_flowcrypt">Nivel 2 — PGP con FlowCrypt</string>
+    <string name="gmail_guide_rendere_piu_sicura_gmail">Hacer Gmail más seguro</string>
+    <string name="gmail_guide_vera_cifratura_end_to">Verdadero cifrado de extremo a extremo: ni siquiera Google puede leer el contenido. El destinatario también necesita una clave pública.</string>
+    <string name="gmail_guide_verifica_corso">Verificando...</string>
+    <string name="gmail_open_flowcrypt">Abrir FlowCrypt</string>
+    <string name="hidden_apps_dialog_message">Selecciona las que reconoces (p. ej. plugins de impresión, componentes de smartwatch): ya no se volverán a señalar.</string>
+    <string name="hidden_apps_dialog_title">Apps sin icono encontradas</string>
+    <string name="hidden_apps_mark_recognized">Marcar como reconocidas</string>
+    <string name="icon_content_description">Icono del cuadro de diálogo</string>
+    <string name="item_view_role_description">Pestaña</string>
+    <string name="material_clock_toggle_content_description">Selecciona AM o PM</string>
+    <string name="material_hour_24h_suffix">%1$s horas</string>
+    <string name="material_hour_selection">Seleccionar hora</string>
+    <string name="material_hour_suffix">%1$s en punto</string>
+    <string name="material_minute_selection">Seleccionar minutos</string>
+    <string name="material_minute_suffix">%1$s minutos</string>
+    <string name="material_timepicker_am">a. m.</string>
+    <string name="material_timepicker_clock_mode_description">Cambia al modo de reloj para escribir la hora.</string>
+    <string name="material_timepicker_hour">Hora</string>
+    <string name="material_timepicker_minute">Minuto</string>
+    <string name="material_timepicker_pm">p. m.</string>
+    <string name="material_timepicker_select_time">Seleccionar la hora</string>
+    <string name="material_timepicker_text_input_mode_description">Cambia al modo de introducción de texto para escribir la hora.</string>
+    <string name="mtrl_badge_numberless_content_description">Notificación nueva</string>
+    <string name="mtrl_checkbox_state_description_checked">Marcada</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Marcada parcialmente</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Sin marcar</string>
+    <string name="mtrl_chip_close_icon_content_description">Retirar %1$s</string>
+    <string name="mtrl_exceed_max_badge_number_content_description" ns2:ignore="PluralsCandidate">Más de %1$d notificaciones nuevas</string>
+    <string name="mtrl_picker_a11y_next_month">Cambiar al mes siguiente</string>
+    <string name="mtrl_picker_a11y_prev_month">Cambiar al mes anterior</string>
+    <string name="mtrl_picker_announce_current_range_selection">Selección de fecha de inicio: %1$s – Selección de fecha de finalización: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">Selección actual: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">ninguna</string>
+    <string name="mtrl_picker_cancel">Cancelar</string>
+    <string name="mtrl_picker_confirm">Aceptar</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Selecciona una fecha</string>
+    <string name="mtrl_picker_date_header_unselected">Fecha seleccionada</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Fecha de finalización: %1$s</string>
+    <string name="mtrl_picker_invalid_format">Formato no válido.</string>
+    <string name="mtrl_picker_invalid_format_example">Ejemplo: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Usar: %1$s</string>
+    <string name="mtrl_picker_invalid_range">El periodo no es válido.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Ir al año actual, %1$d</string>
+    <string name="mtrl_picker_navigate_to_year_description">Ir al año %1$d</string>
+    <string name="mtrl_picker_out_of_range">Fuera del periodo válido: %1$s</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Fecha de inicio–%1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s–Fecha de finalización</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">Selecciona un periodo</string>
+    <string name="mtrl_picker_range_header_unselected">Fecha de inicio–Fecha de finalización</string>
+    <string name="mtrl_picker_save">Guardar</string>
+    <string name="mtrl_picker_start_date_description">Fecha de inicio: %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Fecha</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Fecha de finalización</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Fecha de inicio</string>
+    <string name="mtrl_picker_text_input_day_abbr">d</string>
+    <string name="mtrl_picker_text_input_month_abbr">m</string>
+    <string name="mtrl_picker_text_input_year_abbr">a</string>
+    <string name="mtrl_picker_today_description">Hoy, %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Cambiar al modo de introducción Calendario</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Toca para cambiar a la vista de calendario</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Cambiar al modo de introducción Texto</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Toca para cambiar a la vista de año</string>
+    <string name="mtrl_timepicker_cancel">Cancelar</string>
+    <string name="mtrl_timepicker_confirm">Aceptar</string>
+    <string name="notif_auto_scan_text">%1$d app(s) no reconocida(s) encontradas. Abre el diario para más detalles.</string>
+    <string name="notif_auto_scan_title">El Segugio ha comprobado por su cuenta</string>
+    <string name="notif_channel_reminders_desc">Recordatorios amables, como apagar y encender el teléfono.</string>
+    <string name="notif_channel_reminders_name">Recordatorios de Segugio</string>
+    <string name="notif_channel_status_desc">Notificación persistente, solo cuando hay algo que comprobar.</string>
+    <string name="notif_channel_status_name">Estado de seguridad</string>
+    <string name="notif_restart_text">Apaga y enciende el teléfono hoy, es un buen hábito 🐾</string>
+    <string name="notif_scan_reminder_text">¿Hacemos un control rápido del teléfono? 🐾</string>
+    <string name="notif_status_critical_text">A revisar de inmediato: %1$s.</string>
+    <string name="notif_status_critical_title">🔴 Segugio: atención</string>
+    <string name="notif_status_warning_text">A revisar cuando puedas: %1$s.</string>
+    <string name="notif_status_warning_title">🟡 Segugio: por verificar</string>
+    <string name="notif_title_suggests">Segugio recomienda</string>
+    <string name="notif_usb_text">Si no es tu cargador de confianza, usa un adaptador que bloquee datos.</string>
+    <string name="notif_usb_title">Segugio detecta un cable conectado</string>
+    <string name="onboard_step1_phrase">Echo un vistazo a quién ya está en casa.</string>
+    <string name="onboard_step1_title">Tus apps instaladas</string>
+    <string name="onboard_step1_why">Para construir una primera fotografía (línea base) de qué apps tienes, y darme cuenta si en el futuro aparece una nueva sin que la hayas notado.</string>
+    <string name="onboard_step1_wont">No miro dentro de las apps, solo su nombre y de dónde vienen.</string>
+    <string name="onboard_step3_phrase">Te recuerda las cosas importantes, cuando hace falta.</string>
+    <string name="onboard_step3_title">Notificaciones de Segugio</string>
+    <string name="onboard_step3_why">Para mostrarte recordatorios amables como apagar y encender, controles periódicos, o un aviso si conectas un cable sospechoso.</string>
+    <string name="onboard_step3_wont">No lee las notificaciones de otras apps: solo muestra las suyas.</string>
+    <string name="onboard_step5_phrase">Ahora tengo lo que necesito para empezar a vigilar.</string>
+    <string name="onboard_step5_title">Listo para el análisis en profundidad</string>
+    <string name="onboard_step5_why">Con estos permisos puedo hacer un primer control completo del teléfono y empezar a protegerte con discreción.</string>
+    <string name="onboard_step5_wont">No haré nada sin decírtelo: cada acción importante siempre pasa por ti.</string>
+    <string name="onboard_step_counter">%1$d / %2$d</string>
+    <string name="onboarding_0">1 / 5</string>
+    <string name="onboarding_step_consenti">Permitir</string>
+    <string name="onboarding_step_cosa_fara">Lo que no hará</string>
+    <string name="onboarding_step_frase_rassicurante">Frase tranquilizadora</string>
+    <string name="onboarding_step_limite">Límite</string>
+    <string name="onboarding_step_ora">Ahora no</string>
+    <string name="onboarding_step_passo">PASO 1 DE 5</string>
+    <string name="onboarding_step_perche_serve">Por qué es necesario</string>
+    <string name="onboarding_step_spiegazione">Explicación</string>
+    <string name="onboarding_step_titolo_permesso">Título del permiso</string>
+    <string name="owner_code_dialog_message">Este código solo lo usa Segugio para confirmar que eres tú, tras una larga inactividad del teléfono. Debe tener al menos %1$d caracteres: mejor si no son solo números, para que sea más difícil de adivinar.</string>
+    <string name="owner_code_dialog_message_short">Este código solo lo usa Segugio para confirmar que eres tú, tras una larga inactividad del teléfono. Al menos %1$d caracteres.</string>
+    <string name="owner_code_hint">Al menos %1$d caracteres</string>
+    <string name="owner_code_saved">Código guardado.</string>
+    <string name="owner_code_too_short">Código demasiado corto: se necesitan al menos %1$d caracteres. Inténtalo de nuevo.</string>
+    <string name="owner_code_too_short_no_retry">Código demasiado corto: se necesitan al menos %1$d caracteres.</string>
+    <string name="owner_verification_2">05:00</string>
+    <string name="owner_verification_codice_errato_riprova">Código incorrecto, inténtalo de nuevo.</string>
+    <string name="owner_verification_locked_out">Demasiados códigos incorrectos: inténtalo de nuevo en unos %1$d minuto(s).</string>
+    <string name="owner_verification_reason_timeout">Tiempo agotado sin verificación.</string>
+    <string name="owner_verification_reason_too_many_attempts">Demasiados códigos incorrectos seguidos.</string>
+    <string name="owner_verification_segugio_fa_controllo_sicurezza">Segugio está haciendo un control de seguridad: introduce tu código para confirmar que eres tú.</string>
+    <string name="owner_verification_sei_rimasto_spento_lungo">Has estado desconectado un buen rato</string>
+    <string name="owner_verification_verifica">Verificar</string>
+    <string name="owner_verification_wrong_code">Código incorrecto, inténtalo de nuevo. Intentos restantes: %1$d.</string>
+    <string name="password_toggle_content_description">Mostrar contraseña</string>
+    <string name="perm_camera">Usar la cámara</string>
+    <string name="perm_contacts">Leer contactos</string>
+    <string name="perm_fine_location">Rastrear ubicación precisa</string>
+    <string name="perm_phone_state">Leer estado del teléfono</string>
+    <string name="perm_read_sms">Leer SMS</string>
+    <string name="perm_record_audio">Grabar audio</string>
+    <string name="perm_send_sms">Enviar SMS</string>
+    <string name="perm_storage">Acceder a archivos y fotos</string>
+    <string name="permission_map_and_others">y otras</string>
+    <string name="permission_map_apps_count">app(s)</string>
+    <string name="permission_map_dialog_message">Estas apps tienen permisos peligrosos concedidos. Selecciona las que reconozcas como legítimas (p. ej. Cámara, WhatsApp): no volverán a aparecer en los próximos controles.</string>
+    <string name="permission_map_dialog_title">Permisos peligrosos activos</string>
+    <string name="permission_map_mark_recognized">Marcar como reconocidas</string>
+    <string name="plus_already_active">Plus ya activo ✓</string>
+    <string name="plus_cta">Activar Segugio Plus</string>
+    <string name="plus_feature_1">✓ Recordatorios automáticos (reiniciar, controles periódicos)</string>
+    <string name="plus_feature_2">✓ Widget para la pantalla de inicio</string>
+    <string name="plus_feature_3">✓ Notificación persistente cuando cambia el estado</string>
+    <string name="plus_feature_4">✓ Diario ilimitado (sin límite de 50 entradas)</string>
+    <string name="plus_feature_5">✓ Exporta el diario en PDF</string>
+    <string name="plus_feature_6">✓ Controles programados en automático</string>
+    <string name="plus_feature_7">✓ Evolución en el tiempo (últimos 30 días)</string>
+    <string name="plus_feature_8">✓ Widget ampliable con el historial</string>
+    <string name="plus_features_title">Qué obtienes:</string>
+    <string name="plus_guarantee">🛡️ ¿No estás satisfecho? Escríbenos en un plazo de 14 días: evaluamos el reembolso caso por caso (además de las 48 horas de reembolso automático que ya ofrece Google Play).</string>
+    <string name="plus_no_thanks">No gracias, continuar gratis</string>
+    <string name="plus_nothing_to_restore">No se encontró ninguna compra para esta cuenta de Google Play.</string>
+    <string name="plus_price_fallback">2,99 € pago único</string>
+    <string name="plus_price_loading">Cargando precio…</string>
+    <string name="plus_required_cta">Ver Segugio Plus</string>
+    <string name="plus_required_message">Esta es una función de comodidad de Segugio Plus. Los controles de seguridad siempre son gratis - esta no.</string>
+    <string name="plus_restore">Restaurar compras</string>
+    <string name="plus_restored">Compra restaurada: Plus está activo.</string>
+    <string name="plus_restoring">Comprobando tus compras…</string>
+    <string name="plus_security_note">🛡️ Los controles de seguridad (bloqueo de pantalla, spyware, administradores sospechosos, y todo lo demás en "Nivel de protección") siguen siendo gratis para siempre, con o sin Plus.</string>
+    <string name="plus_subtitle">Comodidad, no seguridad. Todos los controles de seguridad siguen siendo gratis para siempre.</string>
+    <string name="plus_title">Segugio Plus</string>
+    <string name="private_space_guide_apri_l_app_google">Abre la app Google Fotos o Archivos, mantén pulsada la foto/archivo a proteger, toca los tres puntos o "Más", y busca la opción "Mover a Espacio privado" (o "Mover a Carpeta Segura").</string>
+    <string name="private_space_guide_apri_spazio_privato_cartella">Abrir Espacio Privado / Carpeta Segura</string>
+    <string name="private_space_guide_attivarla_prima_volta">1. Activarla la primera vez</string>
+    <string name="private_space_guide_cartella_sicura_spazio_privato">Carpeta Segura / Espacio Privado</string>
+    <string name="private_space_guide_entra_nello_spazio_privato">Entra en el Espacio privado/Carpeta Segura con su PIN, abre la Play Store desde ahí dentro, e instala una segunda copia de la app: solo será visible cuando estés dentro de la habitación blindada.</string>
+    <string name="private_space_guide_i_nomi_esatti_menu">Los nombres exactos de los menús pueden variar ligeramente según el fabricante del teléfono.</string>
+    <string name="private_space_guide_impostazioni_sicurezza_privacy_cerca">Ajustes → Seguridad y privacidad → busca "Espacio privado" (Android) o "Carpeta Segura" (Samsung) → sigue el asistente, que te pedirá crear un PIN separado solo para esa habitación.</string>
+    <string name="private_space_guide_mettere_dentro_app_es">3. Meter dentro una app (p. ej. el banco)</string>
+    <string name="private_space_guide_mettere_dentro_foto_o">2. Meter dentro una foto o un documento</string>
+    <string name="private_space_guide_stanza_porta_blindata_dentro">Una habitación con puerta blindada dentro de tu teléfono, para lo más delicado. Segugio nunca mueve nada por su cuenta: te guía paso a paso, tú decides siempre.</string>
+    <string name="protection_row_0">⬜</string>
+    <string name="protection_row_conseguenza">Consecuencia</string>
+    <string name="protection_row_risolvi">Resolver</string>
+    <string name="protection_row_spiegazione">Explicación</string>
+    <string name="protection_row_titolo">Título</string>
+    <string name="protection_score_1">🟢</string>
+    <string name="protection_score_andamento_nel_tempo">Evolución en el tiempo</string>
+    <string name="protection_score_consigli_aggiuntivi_da_verificare">Sugerencias adicionales (compruébalas tú, Segugio no puede verificarlas por sí solo)</string>
+    <string name="protection_score_controllato_adesso_dal_segugio">Comprobado ahora mismo por Segugio</string>
+    <string name="protection_score_disclaimer_spyware">Segugio detecta spyware común (como mSpy, FlexiSPY) analizando nombres, permisos y comportamientos visibles. No detecta spyware de nivel militar/estatal (Pegasus, FinSpy, Chrysaor), que actúan de forma invisible y no dejan rastros de este tipo. Para una sospecha de ese nivel, se necesitan expertos en informática forense o herramientas especializadas como MVT de Amnistía Internacional.</string>
+    <string name="protection_score_history_empty">Aún no hay historial: vuelve a comprobar en los próximos días.</string>
+    <string name="protection_score_history_locked">Con Segugio Plus ves aquí la evolución de los últimos 30 días, un punto de color por día.</string>
+    <string name="protection_score_livello_protezione">Nivel de protección</string>
+    <string name="protection_score_protezioni_su_attive">0 protecciones de 0 activas</string>
+    <string name="protection_score_sistemare_i_punti_ancora">Para resolver los puntos aún abiertos, vuelve al Panel y abre la sección correspondiente (p. ej. "Amenazas y permisos", "Seguridad avanzada", "Comunicaciones seguras").</string>
+    <string name="result_accessibility_found">Servicios activos encontrados:\n\n%1$s\n\nSi no reconoces alguno de estos servicios o no recuerdas haberlo activado tú, desactívalo.</string>
+    <string name="result_accessibility_none">Ningún servicio de Accesibilidad activo en el dispositivo.</string>
+    <string name="result_anti_forzatura_threshold_failed">Device Admin está activo, pero el umbral no se configuró. Revisa el diario.</string>
+    <string name="result_auto_scan_activated">Controles automáticos activados.</string>
+    <string name="result_auto_scan_deactivated">Controles automáticos desactivados.</string>
+    <string name="result_bluetooth_nfc">Bluetooth: %1$s\nNFC: %2$s</string>
+    <string name="result_cancel">Cancelar</string>
+    <string name="result_change_keyboard">Cambiar teclado</string>
+    <string name="result_close">Cerrar</string>
+    <string name="result_go_disable">Ir a desactivarlas</string>
+    <string name="result_go_play_store_signal">Ir a Play Store para Signal</string>
+    <string name="result_go_settings">Ir a Ajustes</string>
+    <string name="result_keyboard_current">Teclado activo:\n%1$s</string>
+    <string name="result_keyboard_trusted">Es de confianza. ✅</string>
+    <string name="result_keyboard_untrusted">No está entre los reconocidos como de confianza. ⚠️</string>
+    <string name="result_ok">OK</string>
+    <string name="result_overlay_found">Apps encontradas:\n\n%1$s\n\nSi no reconoces por qué una app necesita esto, puedes quitarle el permiso con un toque. En algunos teléfonos el botón de abajo abre la lista completa en vez de la app directamente: en ese caso busca simplemente "%2$s" en la lista.</string>
+    <string name="result_overlay_none">Ninguna app tiene permiso para dibujar sobre otras apps.</string>
+    <string name="result_reminder_activated">Recordatorio activado.</string>
+    <string name="result_review_permission">Revisar este permiso</string>
+    <string name="result_review_services">Revisar estos servicios</string>
+    <string name="result_save">Guardar</string>
+    <string name="result_scan_reminder_activated">Recordatorio de control activado.</string>
+    <string name="result_secure_comms_none">Todavía no tienes ninguna de estas apps. Para empezar, Segugio recomienda Signal: es gratuita, de código abierto, y la más usada también por periodistas y activistas.</string>
+    <string name="result_set_owner_code_first">Primero establece un código de propietario.</string>
+    <string name="result_sideloading">Depuración USB (ADB): %1$s\nOpciones de desarrollador: %2$s</string>
+    <string name="result_state_off">apagado ✅</string>
+    <string name="result_state_on">ACTIVO</string>
+    <string name="result_state_on_warning">ACTIVO ⚠️</string>
+    <string name="result_state_unverifiable">no verificable en este dispositivo</string>
+    <string name="result_unknown">desconocido</string>
+    <string name="result_view_all_apps_permission">Ver todas las apps con este permiso</string>
+    <string name="result_vpn_active">Túnel VPN activo: estás protegido en esta red. 🐾</string>
+    <string name="result_vpn_inactive">Ningún túnel VPN activo. En redes públicas, mejor activar uno.</string>
+    <string name="result_wifi_not_connected">No estás conectado a ninguna red Wi-Fi en este momento.</string>
+    <string name="result_wifi_open">Esta red Wi-Fi está abierta, sin contraseña: mejor activa una VPN antes de continuar.</string>
+    <string name="result_wifi_secured">Esta red Wi-Fi está protegida con contraseña. 🐾</string>
+    <string name="result_wifi_unknown">No he podido verificar esta red Wi-Fi.</string>
+    <string name="root_banner_message">Con el root, una app maliciosa puede leer los datos de cualquier otra app, cifrado incluido: el Segugio no puede garantizar la protección de sus datos (diario, código del propietario) en estas condiciones.</string>
+    <string name="root_banner_title">🔴 Este teléfono parece tener permisos de root activos</string>
+    <string name="row_consequence_prefix">Si no lo haces: %1$s</string>
+    <string name="row_ok_hint">Todo en orden, tranquilo.</string>
+    <string name="scan_app_nome_app">Nombre de la app</string>
+    <string name="scan_completed">Control completado</string>
+    <string name="scan_segugio_sta_annusando_giro">Segugio está olfateando por ahí\u2026</string>
+    <string name="scan_summary_all_known">%1$d app(s) revisadas. Ninguna novedad respecto a la última vez.</string>
+    <string name="scan_summary_unknown_found">%1$d app(s) revisadas. %2$d no estaba(n) ayer: %3$s. ¿Quieres echarles un vistazo juntos?</string>
+    <string name="scan_torna_alla_dashboard">Volver al panel</string>
+    <string name="score_summary">%1$d en orden · %2$d por verificar · %3$d crítico(s)</string>
+    <string msgid="6264217191555673260" name="search_menu_title">"Buscar"</string>
+    <string name="searchview_clear_text_content_description">Borrar texto</string>
+    <string name="searchview_navigation_content_description">Atrás</string>
+    <string name="self_certified_title_suffix">%1$s (autocertificado)</string>
+    <string name="self_report_already_done">Ya lo he hecho</string>
+    <string name="self_report_dialog_message">Segugio no puede verificar esto automáticamente (Android no lo permite). Puedes abrir la guía, o decirme que ya lo has hecho.</string>
+    <string name="self_report_open_guide">Abrir la guía</string>
+    <string name="self_report_undo">En realidad no, vuelve a marcarlo en amarillo</string>
+    <string name="side_sheet_accessibility_pane_title">Hoja lateral</string>
+    <string name="smishing_guide_cosa_fare_caso_dubbio">Qué hacer en caso de duda</string>
+    <string name="smishing_guide_link_accorciati_o_indirizzi">• Enlaces acortados o con direcciones extrañas, distintas del sitio oficial\n• Una sensación de urgencia artificial ("Tu cuenta será bloqueada en 1 hora")\n• Remitentes desconocidos que piden datos personales o códigos de acceso\n• Errores ortográficos o un tono inusual para la entidad que dice escribir</string>
+    <string name="smishing_guide_qr_code_attaccati_sopra">• Códigos QR pegados sobre otros, en lugares públicos (aparcamientos, restaurantes)\n• QR recibidos por email o SMS de remitentes desconocidos\n• Solicitudes de acceso o pago justo después de escanear\n• Ninguna posibilidad de ver la dirección antes de abrirla</string>
+    <string name="smishing_guide_riconoscere_sms_qr_code">Reconocer SMS y códigos QR sospechosos</string>
+    <string name="smishing_guide_segnali_da_qr_code">Señales de un código QR sospechoso</string>
+    <string name="smishing_guide_segnali_da_sms_sospetti">Señales de un SMS sospechoso</string>
+    <string name="smishing_guide_segugio_legge_mai_i">Segugio nunca lee tus mensajes: aquí solo encontrarás consejos generales para reconocer intentos de estafa.</string>
+    <string name="smishing_guide_toccare_link_contatta_l">No toques el enlace. Contacta con la entidad (banco, mensajería, etc.) a través de un canal oficial que ya conozcas, no el indicado en el mensaje sospechoso.</string>
+    <string msgid="6277540029070332960" name="status_bar_notification_info_overflow">"999+"</string>
+    <string name="tracker_guide_apri_le_impostazioni_sicurezza">Abrir ajustes de seguridad</string>
+    <string name="tracker_guide_dentro_lo_strumento_cerca">Dentro de la herramienta, busca un botón como "Escanear ahora": comprueba si hay algún dispositivo desconocido que te esté siguiendo desde hace tiempo.</string>
+    <string name="tracker_guide_fare_scansione_manuale">2. Hacer un escaneo manual</string>
+    <string name="tracker_guide_ne_trova_uno">3. Si encuentra uno</string>
+    <string name="tracker_guide_percorso_esatto_nei_menu">La ruta exacta en los menús varía ligeramente según el fabricante y la versión de Android.</string>
+    <string name="tracker_guide_rilevatore_tracker_sconosciuti">Detector de rastreadores desconocidos</string>
+    <string name="tracker_guide_segugio_ti_apre_le">Segugio te abre los Ajustes: en cuanto se abran, toca la lupa arriba y escribe "rastreador". Es la forma más fiable en cualquier teléfono, porque la ruta exacta en los menús cambia de un fabricante a otro.</string>
+    <string name="tracker_guide_segui_le_istruzioni_sullo">Sigue las instrucciones en pantalla: normalmente puedes hacerlo sonar para localizarlo físicamente, ver desde cuándo te sigue, y desactivarlo.</string>
+    <string name="tracker_guide_trovare_lo_strumento">1. Encontrar la herramienta</string>
+    <string name="tracker_guide_uno_strumento_gia_presente">Una herramienta ya integrada en Android para encontrar dispositivos de localización ocultos (tipo AirTag) que alguien pueda haber puesto cerca de ti sin que lo sepas.</string>
+    <string name="vignette_anti_forzatura_message">Segugio activará una función ya presente en Android: si alguien introduce mal el código de desbloqueo %1$d veces seguidas, el teléfono borra los datos por sí solo, por protección. El teléfono ya debe tener un PIN o patrón de desbloqueo configurados.</string>
+    <string name="vignette_anti_forzatura_title">Protección antiataque de fuerza bruta</string>
+    <string name="vignette_auto_scan_message">El Segugio comprobará por su cuenta, cada %1$d día(s), si han aparecido apps nuevas no reconocidas - sin que tengas que abrir la app. Si encuentra algo, lo anota en el diario y te avisa con una notificación.</string>
+    <string name="vignette_auto_scan_title">Controles automáticos</string>
+    <string name="vignette_autoblocker_guide_message">Si tu teléfono es un Samsung reciente, Segugio te mostrará cómo encontrar "Bloqueo Automático": una protección de máxima seguridad ya incluida, que bloquea a la vez apps de fuentes desconocidas, comandos por cable USB, imágenes peligrosas en mensajes y actualizaciones no oficiales. En teléfonos de otros fabricantes esta función no existe.</string>
+    <string name="vignette_autoblocker_guide_title">Bloqueo Automático (Samsung)</string>
+    <string name="vignette_backup_guide_message">Segugio te mostrará cómo comprobar si la copia de seguridad del teléfono está cifrada, y qué hacer si aún no lo está.</string>
+    <string name="vignette_backup_guide_title">Copia de seguridad en la nube</string>
+    <string name="vignette_check_accessibility_message">Segugio comprobará qué servicios de Accesibilidad están activos en el teléfono: es el método más usado por los troyanos bancarios reales para tomar el control de la pantalla, así que siempre vale la pena revisarlo. Nota: si activas o desactivas un servicio, el propio Android (no Segugio) puede pedirte algunos pasos de confirmación extra - pulsa el botón Atrás del teléfono cuando termines, para volver aquí.</string>
+    <string name="vignette_check_accessibility_title">Servicios de Accesibilidad</string>
+    <string name="vignette_check_adb_message">Segugio comprobará si la Depuración USB y las Opciones de desarrollador están activas: son puertos de servicio útiles para programadores, pero un riesgo innecesario si se dejan encendidos sin motivo.</string>
+    <string name="vignette_check_adb_title">Depuración USB y Opciones de desarrollador</string>
+    <string name="vignette_check_bt_nfc_message">Segugio comprobará si Bluetooth y NFC están encendidos: mantenerlos apagados cuando no se necesitan reduce la superficie que un atacante podría aprovechar.</string>
+    <string name="vignette_check_bt_nfc_title">Bluetooth y NFC</string>
+    <string name="vignette_check_comms_message">Segugio solo comprobará si apps como Signal, Threema, Proton Mail, Tutanota o FlowCrypt están instaladas en el teléfono. Nunca abre ni lee ninguna conversación.</string>
+    <string name="vignette_check_comms_title">Comunicaciones seguras</string>
+    <string name="vignette_check_keyboard_message">Segugio solo mirará el nombre del teclado que estás usando para escribir: un teclado poco fiable podría ver todo lo que tecleas, contraseñas incluidas.</string>
+    <string name="vignette_check_keyboard_title">Teclado activo</string>
+    <string name="vignette_check_overlay_message">Segugio comprobará qué apps tienen permiso para dibujar sobre las demás, usado por los ataques que muestran una pantalla falsa sobre la real (p. ej. una falsa página de inicio de sesión).</string>
+    <string name="vignette_check_overlay_title">Permiso de superposición</string>
+    <string name="vignette_check_vpn_message">Segugio comprobará si hay un túnel VPN activo en este momento en el teléfono. No ve qué haces en línea: solo comprueba si el túnel existe o no.</string>
+    <string name="vignette_check_vpn_title">Control de VPN</string>
+    <string name="vignette_check_wifi_message">Segugio comprobará si la red Wi-Fi a la que estás conectado tiene contraseña o está abierta para todos (típico de cafeterías, estaciones, aeropuertos). No ve qué haces en línea: solo comprueba si la propia red está protegida.</string>
+    <string name="vignette_check_wifi_title">Seguridad del Wi-Fi</string>
+    <string name="vignette_gmail_guide_message">Segugio te mostrará una guía con los pasos para hacer Gmail más seguro: ningún cambio automático, decides tú cada paso.</string>
+    <string name="vignette_gmail_guide_title">Guía de Gmail</string>
+    <string name="vignette_guide_2g_message">Segugio te llevará a los ajustes de red del teléfono, donde puedes desactivar el 2G: ayuda contra las antenas falsas, pero en teléfonos antiguos o zonas con poca cobertura puede causar problemas en llamadas y SMS. La decisión final siempre es tuya.</string>
+    <string name="vignette_guide_2g_title">Desactivar red 2G</string>
+    <string name="vignette_open_diary_message">Segugio te mostrará la lista de lo que ha hecho hasta ahora, en palabras sencillas: no se recopila ningún dato nuevo solo por abrir esta pantalla.</string>
+    <string name="vignette_open_diary_title">El diario</string>
+    <string name="vignette_private_space_message">Segugio te mostrará una guía paso a paso sobre cómo activar la habitación blindada y qué meter dentro. Ningún cambio automático: decides tú cada paso.</string>
+    <string name="vignette_private_space_title">Carpeta Segura / Espacio Privado</string>
+    <string name="vignette_reminder_message">Segugio te recordará, cada día, apagar y encender el teléfono: es un hábito que ayuda contra el spyware avanzado que solo vive en la memoria del teléfono encendido.</string>
+    <string name="vignette_reminder_title">Recordatorio de apagar y encender</string>
+    <string name="vignette_scan_message">Segugio recorrerá la lista de apps instaladas en el teléfono, una a una, para detectar si algo ha cambiado desde la última vez. No mira dentro de las demás apps: solo lee sus nombres, como los carteles en las puertas de una casa.</string>
+    <string name="vignette_scan_reminder_message">Segugio te recordará, cada %1$d días, hacer un control rápido de las apps: un toque en la notificación abre el escaneo al instante. A diferencia del recordatorio de apagar y encender, este se repite solo.</string>
+    <string name="vignette_scan_reminder_title">Recordatorio de control</string>
+    <string name="vignette_scan_title">Control de apps</string>
+    <string name="vignette_simulate_inactivity_message">Te mostramos la misma pantalla que aparecería de verdad tras días de inactividad, para que puedas asegurarte de que todavía recuerdas tu código de propietario antes de que importe de verdad.</string>
+    <string name="vignette_simulate_inactivity_title">Control tras larga inactividad</string>
+    <string name="vignette_smishing_guide_message">Segugio te mostrará consejos generales para reconocer SMS y códigos QR fraudulentos. Nunca lee tus mensajes reales: aquí solo encontrarás indicaciones educativas.</string>
+    <string name="vignette_smishing_guide_title">Guía de SMS y QR sospechosos</string>
+    <string name="vignette_tracker_guide_message">Segugio te mostrará cómo encontrar y usar la herramienta ya integrada en Android para descubrir dispositivos de localización desconocidos (tipo AirTag) ocultos cerca de ti.</string>
+    <string name="vignette_tracker_guide_title">Detector de rastreadores</string>
+    <string name="widget_last_check">Último control: %1$s</string>
+    <string name="widget_plus_locked">Desbloquea Plus para ver el estado aquí</string>
+    <string name="widget_segugio_0">🟢</string>
+    <string name="widget_segugio_segugio">Segugio</string>
+    <string name="widget_segugio_tutto_tranquillo">Todo tranquilo</string>
+    <string name="widget_status_critical">%1$d crítico(s)</string>
+    <string name="widget_status_ok">Todo tranquilo</string>
+    <string name="widget_status_warning">%1$d por verificar</string>
+</resources>

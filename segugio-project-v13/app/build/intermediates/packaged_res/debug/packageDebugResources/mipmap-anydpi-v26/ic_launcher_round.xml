@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icona scudo (blu navy/oro con il Segugio), generata con IA dall'utente,
+     scelta come logo ufficiale coerente col brand. Lo sfondo dell'immagine
+     è già blu navy uguale al colore di sfondo dell'app, quindi non ci sono
+     cuciture visibili qualunque sia la forma (cerchio/squircle) applicata
+     dal launcher. -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/bg_deep" />
+    <foreground android:drawable="@drawable/ic_launcher_shield" />
+    <monochrome android:drawable="@drawable/ic_launcher_monochrome" />
+</adaptive-icon>

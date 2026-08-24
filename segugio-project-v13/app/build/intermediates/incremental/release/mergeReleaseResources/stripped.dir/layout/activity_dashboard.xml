@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_deep"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical|end">
+
+            <TextView
+                android:id="@+id/btnSegugioPlus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="8dp"
+                android:textSize="13sp"
+                android:textColor="@color/gold"
+                android:text="@string/dashboard_btn_segugio_plus" />
+
+            <TextView
+                android:id="@+id/txtLanguagePicker"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="8dp"
+                android:textSize="13sp"
+                android:textColor="@color/text_muted"
+                android:text="🌐" />
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"
+            android:text="@string/dashboard_headline" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="8dp"
+            android:textColor="@color/text_muted"
+            android:gravity="center"
+            android:text="@string/dashboard_subheadline" />
+
+        <Button
+            android:id="@+id/btnProtectionScore"
+            style="@style/SegugioButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="8dp"
+            android:text="@string/dashboard_btn_protection_score" />
+
+        <!-- ===== CONTROLLI RAPIDI ===== -->
+        <TextView
+            android:id="@+id/headerControlliRapidi"
+            style="@style/SectionHeader"
+            android:text="@string/dashboard_header_controlli_rapidi" />
+
+        <LinearLayout
+            android:id="@+id/sectionControlliRapidi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:visibility="gone">
+
+            <Button
+                android:id="@+id/btnScanNow"
+                style="@style/SegugioButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/dashboard_btn_scan_now" />
+
+            <Button
+                android:id="@+id/btnScheduleReminder"
+                style="@style/SegugioButtonGhost"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/dashboard_btn_schedule_reminder" />
+
+            <Button
+                android:id="@+id/btnScheduleScanReminder"
+                style="@style/SegugioButtonGhost"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/dashboard_btn_schedule_scan_reminder" />
+
+            <Button
+                android:id="@+id/btnToggleAutoScan"
+                style="@style/SegugioButtonGhost"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/dashboard_btn_schedule_auto_scan" />
+
+            <Button
+                android:id="@+id/btnOpenDiary"
+                style="@style/SegugioButtonGhost"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/dashboard_btn_open_diary" />
+
+        </LinearLayout>
+
+        <!-- ===== SICUREZZA AVANZATA ===== -->
+        <TextView
+            android:id="@+id/headerSicurezza"
+            style="@style/SectionHeader"
+            android:text="@string/dashboard_header_sicurezza" />
+
+        <LinearLayout
+            android:id="@+id/sectionSicurezza"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:visibility="gone">
+
+            <Button
+                android:id="@+id/btnEnableAntiForzatura"
+                style="@style/SegugioButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/dashboard_btn_enable_anti_forzatura" />
+
+            <Button
+                android:id="@+id/btnSetOwnerCode"
+                style="@style/SegugioButtonGhost"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/dashboard_btn_set_owner_code" />
+
+            <Button
+                android:id="@+id/btnSimulateInactivity"
+                style="@style/SegugioButtonGhost"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/dashboard_btn_simulate_inactivity" />
+
+        </LinearLayout>
+
+        <!-- ===== COMUNICAZIONI ===== -->
+        <TextView
+            android:id="@+id/headerComunicazioni"
+            style="@style/SectionHeader"
+            android:text="@string/dashboard_header_comunicazioni" />
+
+        <LinearLayout
+            android:id="@+id/sectionComunicazioni"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:visibility="gone">
+
+            <Button
+                android:id="@+id/btnCheckVpn"
+                style="@style/SegugioButtonGhost"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/dashboard_btn_check_vpn" />
+
+            <Button
+                android:id="@+id/btnCheckWifi"
+                style="@style/SegugioButtonGhost"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/dashboard_btn_check_wifi" />
+
+            <Button
+                android:id="@+id/btnCheckSecureComms"
+                style="@style/SegugioButtonGhost"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/dashboard_btn_check_secure_comms" />
+
+            <Button
+                android:id="@+id/btnGmailGuide"
+                style="@style/SegugioButtonGhost"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/dashboard_btn_gmail_guide" />
+
+        </LinearLayout>
+
+        <!-- ===== MINACCE E PERMESSI ===== -->
+        <TextView
+            android:id="@+id/headerMinacce"
+            style="@style/SectionHeader"
+            android:text="@string/dashboard_header_minacce" />
+
+        <LinearLayout
+            android:id="@+id/sectionMinacce"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:visibility="gone">
+
+            <Button
+                android:id="@+id/btnCheckAccessibilityThreat"
+                style="@style/SegugioButtonGhost"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/dashboard_btn_check_accessibility" />
+
+            <Button
+                android:id="@+id/btnCheckOverlay"
+                style="@style/SegugioButtonGhost"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/dashboard_btn_check_overlay" />
+
+            <Button
+                android:id="@+id/btnCheckSideloading"
+                style="@style/SegugioButtonGhost"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/dashboard_btn_check_sideloading" />
+
+            <Button
+                android:id="@+id/btnDisable2g"
+                style="@style/SegugioButtonGhost"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/dashboard_btn_disable_2g" />
+
+            <Button
+                android:id="@+id/btnPrivateSpace"
+                style="@style/SegugioButtonGhost"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/dashboard_btn_private_space" />
+
+            <Button
+                android:id="@+id/btnCheckBluetoothNfc"
+                style="@style/SegugioButtonGhost"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/dashboard_btn_check_bluetooth_nfc" />
+
+            <Button
+                android:id="@+id/btnTrackerGuide"
+                style="@style/SegugioButtonGhost"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/dashboard_btn_tracker_guide" />
+
+            <Button
+                android:id="@+id/btnCheckKeyboard"
+                style="@style/SegugioButtonGhost"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/dashboard_btn_check_keyboard" />
+
+            <Button
+                android:id="@+id/btnSmishingGuide"
+                style="@style/SegugioButtonGhost"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/dashboard_btn_smishing_guide" />
+
+            <Button
+                android:id="@+id/btnBackupGuide"
+                style="@style/SegugioButtonGhost"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/dashboard_btn_backup_guide" />
+
+            <Button
+                android:id="@+id/btnAutoBlockerGuide"
+                style="@style/SegugioButtonGhost"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/dashboard_btn_autoblocker_guide" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

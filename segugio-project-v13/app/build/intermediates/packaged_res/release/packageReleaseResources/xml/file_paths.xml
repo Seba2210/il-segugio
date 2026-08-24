@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Percorsi che il FileProvider ha il permesso di condividere fuori
+     dall'app. Solo la cartella cache/diary_export/, dove viene scritto
+     il PDF esportato del diario - nient'altro. -->
+<paths>
+    <cache-path name="diary_export" path="diary_export/" />
+</paths>

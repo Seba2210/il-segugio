@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingTop="10dp"
+    android:paddingBottom="10dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/txtRowIcon"
+            android:layout_width="28dp"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:text="@string/protection_row_0" />
+
+        <TextView
+            android:id="@+id/txtRowTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:textColor="@color/text_primary"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:text="@string/protection_row_titolo" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/txtRowHint"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="28dp"
+        android:textColor="@color/text_muted"
+        android:textSize="13sp"
+        android:layout_marginTop="2dp"
+        android:text="@string/protection_row_spiegazione" />
+
+    <TextView
+        android:id="@+id/txtRowConsequence"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="28dp"
+        android:layout_marginTop="4dp"
+        android:textColor="@color/ember"
+        android:textSize="12sp"
+        android:visibility="gone"
+        android:text="@string/protection_row_conseguenza" />
+
+    <Button
+        android:id="@+id/btnRowResolve"
+        style="@style/SegugioButtonGhost"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="28dp"
+        android:layout_marginTop="8dp"
+        android:visibility="gone"
+        android:text="@string/protection_row_risolvi" />
+
+</LinearLayout>

@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_deep"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <LinearLayout
+            android:id="@+id/containerRootBanner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@color/alert_red"
+            android:padding="16dp"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_primary"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:text="@string/root_banner_title" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textColor="@color/text_primary"
+                android:textSize="12sp"
+                android:text="@string/root_banner_message" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"
+            android:text="@string/protection_score_livello_protezione" />
+
+        <TextView
+            android:id="@+id/txtScorePercent"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:textSize="64sp"
+            android:text="@string/protection_score_1" />
+
+        <TextView
+            android:id="@+id/txtScoreSummary"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textColor="@color/text_muted"
+            android:gravity="center"
+            android:text="@string/protection_score_protezioni_su_attive" />
+
+        <TextView
+            style="@style/SectionLabel"
+            android:layout_marginTop="28dp"
+            android:text="@string/protection_score_controllato_adesso_dal_segugio" />
+
+        <LinearLayout
+            android:id="@+id/containerChecklist"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <TextView
+            style="@style/SectionLabel"
+            android:text="@string/protection_score_consigli_aggiuntivi_da_verificare" />
+
+        <LinearLayout
+            android:id="@+id/containerRecommendations"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <TextView
+            style="@style/SectionLabel"
+            android:text="@string/protection_score_andamento_nel_tempo" />
+
+        <LinearLayout
+            android:id="@+id/containerHistoryLocked"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/section_header_bg"
+            android:padding="16dp"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_muted"
+                android:textSize="13sp"
+                android:gravity="center"
+                android:text="@string/protection_score_history_locked" />
+
+            <Button
+                android:id="@+id/btnHistoryUnlockPlus"
+                style="@style/SegugioButtonGhost"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="8dp"
+                android:text="@string/plus_required_cta" />
+        </LinearLayout>
+
+        <HorizontalScrollView
+            android:id="@+id/scrollHistoryDots"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:id="@+id/containerHistoryDots"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="8dp" />
+        </HorizontalScrollView>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:textColor="@color/text_muted"
+            android:textSize="12sp"
+            android:text="@string/protection_score_sistemare_i_punti_ancora" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="24dp"
+            android:background="@drawable/section_header_bg"
+            android:padding="12dp"
+            android:textColor="@color/text_muted"
+            android:textSize="11sp"
+            android:text="@string/protection_score_disclaimer_spyware" />
+
+    </LinearLayout>
+</ScrollView>

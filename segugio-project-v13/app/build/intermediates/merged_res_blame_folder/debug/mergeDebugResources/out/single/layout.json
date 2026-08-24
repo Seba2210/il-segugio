@@ -1,0 +1,78 @@
+[
+    {
+        "merged": "com.segugio.spike.app-mergeDebugResources-42:/layout/activity_private_space_guide.xml",
+        "source": "com.segugio.spike.app-main-45:/layout/activity_private_space_guide.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-mergeDebugResources-42:/layout/item_scan_app.xml",
+        "source": "com.segugio.spike.app-main-45:/layout/item_scan_app.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-mergeDebugResources-42:/layout/activity_autoblocker_guide.xml",
+        "source": "com.segugio.spike.app-main-45:/layout/activity_autoblocker_guide.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-mergeDebugResources-42:/layout/activity_smishing_guide.xml",
+        "source": "com.segugio.spike.app-main-45:/layout/activity_smishing_guide.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-mergeDebugResources-42:/layout/activity_owner_verification.xml",
+        "source": "com.segugio.spike.app-main-45:/layout/activity_owner_verification.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-mergeDebugResources-42:/layout/activity_tracker_guide.xml",
+        "source": "com.segugio.spike.app-main-45:/layout/activity_tracker_guide.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-mergeDebugResources-42:/layout/activity_gmail_guide.xml",
+        "source": "com.segugio.spike.app-main-45:/layout/activity_gmail_guide.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-mergeDebugResources-42:/layout/activity_protection_score.xml",
+        "source": "com.segugio.spike.app-main-45:/layout/activity_protection_score.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-mergeDebugResources-42:/layout/activity_segugio_plus.xml",
+        "source": "com.segugio.spike.app-main-45:/layout/activity_segugio_plus.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-mergeDebugResources-42:/layout/activity_scan.xml",
+        "source": "com.segugio.spike.app-main-45:/layout/activity_scan.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-mergeDebugResources-42:/layout/activity_dashboard.xml",
+        "source": "com.segugio.spike.app-main-45:/layout/activity_dashboard.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-mergeDebugResources-42:/layout/widget_segugio.xml",
+        "source": "com.segugio.spike.app-main-45:/layout/widget_segugio.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-mergeDebugResources-42:/layout/fragment_onboarding_step.xml",
+        "source": "com.segugio.spike.app-main-45:/layout/fragment_onboarding_step.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-mergeDebugResources-42:/layout/activity_onboarding.xml",
+        "source": "com.segugio.spike.app-main-45:/layout/activity_onboarding.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-mergeDebugResources-42:/layout/item_diary_entry.xml",
+        "source": "com.segugio.spike.app-main-45:/layout/item_diary_entry.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-mergeDebugResources-42:/layout/activity_diary.xml",
+        "source": "com.segugio.spike.app-main-45:/layout/activity_diary.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-mergeDebugResources-42:/layout/item_protection_row.xml",
+        "source": "com.segugio.spike.app-main-45:/layout/item_protection_row.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-mergeDebugResources-42:/layout/activity_backup_guide.xml",
+        "source": "com.segugio.spike.app-main-45:/layout/activity_backup_guide.xml"
+    },
+    {
+        "merged": "com.segugio.spike.app-mergeDebugResources-42:/layout/widget_segugio_expanded.xml",
+        "source": "com.segugio.spike.app-main-45:/layout/widget_segugio_expanded.xml"
+    }
+]
